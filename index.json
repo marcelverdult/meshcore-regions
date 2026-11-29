@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:14:07Z",
+  "generated_at": "2026-11-29T11:19:00Z",
   "tree": [
     {
       "code": "ad",
@@ -4517,6 +4517,11 @@
             {
               "code": "de-bw-mn",
               "name": "mn",
+              "regions": []
+            },
+            {
+              "code": "de-bw-mos",
+              "name": "mos",
               "regions": []
             },
             {
@@ -9430,6 +9435,16 @@
         {
           "code": "lu-alert",
           "name": "alert",
+          "regions": []
+        },
+        {
+          "code": "lu-sued",
+          "name": "sued",
+          "regions": []
+        },
+        {
+          "code": "lu-zentrum",
+          "name": "zentrum",
           "regions": []
         }
       ]
@@ -18242,6 +18257,10 @@
       "name": "mn"
     },
     {
+      "path": "de-bw-mos",
+      "name": "mos"
+    },
+    {
       "path": "de-bw-muel",
       "name": "Müllheim"
     },
@@ -22244,6 +22263,14 @@
     {
       "path": "lu-alert",
       "name": "alert"
+    },
+    {
+      "path": "lu-sued",
+      "name": "sued"
+    },
+    {
+      "path": "lu-zentrum",
+      "name": "zentrum"
     },
     {
       "path": "luz",

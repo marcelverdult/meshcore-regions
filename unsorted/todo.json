@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:14:07Z",
+  "generated_at": "2026-11-29T11:19:00Z",
   "buckets": {
     "a": [
       {
@@ -1287,6 +1287,16 @@
         "raw": "dk46",
         "reason": "no_root",
         "first_seen": "2026-10-25T07:59:15Z"
+      },
+      {
+        "raw": "dk469",
+        "reason": "no_root",
+        "first_seen": "2026-11-29T11:19:00Z"
+      },
+      {
+        "raw": "dk4690",
+        "reason": "no_root",
+        "first_seen": "2026-11-29T11:19:00Z"
       },
       {
         "raw": "dk47",
