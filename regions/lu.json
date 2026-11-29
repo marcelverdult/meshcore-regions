@@ -6,6 +6,16 @@
       "code": "lu-alert",
       "name": "alert",
       "regions": []
+    },
+    {
+      "code": "lu-sued",
+      "name": "sued",
+      "regions": []
+    },
+    {
+      "code": "lu-zentrum",
+      "name": "zentrum",
+      "regions": []
     }
   ]
 }

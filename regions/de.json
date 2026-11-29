@@ -420,6 +420,11 @@
           "regions": []
         },
         {
+          "code": "de-bw-mos",
+          "name": "mos",
+          "regions": []
+        },
+        {
           "code": "de-bw-muel",
           "name": "Müllheim",
           "regions": []
