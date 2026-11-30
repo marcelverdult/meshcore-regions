@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:19:00Z",
+  "generated_at": "2026-11-30T12:45:16Z",
   "tree": [
     {
       "code": "ad",
@@ -6711,6 +6711,11 @@
           "regions": []
         },
         {
+          "code": "de-sar",
+          "name": "sar",
+          "regions": []
+        },
+        {
           "code": "de-sh",
           "name": "Schleswig-Holstein",
           "regions": [
@@ -8045,6 +8050,11 @@
           ]
         },
         {
+          "code": "fr-12",
+          "name": "12",
+          "regions": []
+        },
+        {
           "code": "fr-13",
           "name": "13",
           "regions": []
@@ -8501,6 +8511,11 @@
         {
           "code": "fr-occ",
           "name": "occ",
+          "regions": []
+        },
+        {
+          "code": "fr-ouest",
+          "name": "ouest",
           "regions": []
         },
         {
@@ -19897,6 +19912,10 @@
       "name": "saarlorlux"
     },
     {
+      "path": "de-sar",
+      "name": "sar"
+    },
+    {
       "path": "de-sh",
       "name": "Schleswig-Holstein"
     },
@@ -20985,6 +21004,10 @@
       "name": "26"
     },
     {
+      "path": "fr-12",
+      "name": "12"
+    },
+    {
       "path": "fr-13",
       "name": "13"
     },
@@ -21343,6 +21366,10 @@
     {
       "path": "fr-occ",
       "name": "occ"
+    },
+    {
+      "path": "fr-ouest",
+      "name": "ouest"
     },
     {
       "path": "fr-pac",

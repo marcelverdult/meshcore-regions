@@ -44,6 +44,11 @@
       ]
     },
     {
+      "code": "fr-12",
+      "name": "12",
+      "regions": []
+    },
+    {
       "code": "fr-13",
       "name": "13",
       "regions": []
@@ -500,6 +505,11 @@
     {
       "code": "fr-occ",
       "name": "occ",
+      "regions": []
+    },
+    {
+      "code": "fr-ouest",
+      "name": "ouest",
       "regions": []
     },
     {
