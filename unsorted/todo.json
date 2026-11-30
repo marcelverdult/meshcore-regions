@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:19:00Z",
+  "generated_at": "2026-11-30T12:45:16Z",
   "buckets": {
     "a": [
       {
@@ -3021,6 +3021,11 @@
         "raw": "kov",
         "reason": "no_root",
         "first_seen": "2026-08-07T14:55:38Z"
+      },
+      {
+        "raw": "kraichagu",
+        "reason": "no_root",
+        "first_seen": "2026-11-30T12:45:16Z"
       },
       {
         "raw": "kraichgau",
