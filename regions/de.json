@@ -2202,6 +2202,16 @@
           "regions": []
         },
         {
+          "code": "de-nw-ham",
+          "name": "ham",
+          "regions": []
+        },
+        {
+          "code": "de-nw-hamm",
+          "name": "hamm",
+          "regions": []
+        },
+        {
           "code": "de-nw-hf",
           "name": "hf",
           "regions": []
