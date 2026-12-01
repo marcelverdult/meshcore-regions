@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:45:16Z",
+  "generated_at": "2026-12-01T20:13:52Z",
   "tree": [
     {
       "code": "ad",
@@ -6302,6 +6302,16 @@
               "regions": []
             },
             {
+              "code": "de-nw-ham",
+              "name": "ham",
+              "regions": []
+            },
+            {
+              "code": "de-nw-hamm",
+              "name": "hamm",
+              "regions": []
+            },
+            {
               "code": "de-nw-hf",
               "name": "hf",
               "regions": []
@@ -9293,6 +9303,11 @@
         {
           "code": "it-vda",
           "name": "Valle d'Aosta",
+          "regions": []
+        },
+        {
+          "code": "it-vem",
+          "name": "vem",
           "regions": []
         },
         {
@@ -12916,6 +12931,11 @@
           "regions": []
         },
         {
+          "code": "us-midatlantic",
+          "name": "midatlantic",
+          "regions": []
+        },
+        {
           "code": "us-midwest",
           "name": "midwest",
           "regions": []
@@ -12980,7 +13000,13 @@
         {
           "code": "us-pa",
           "name": "pa",
-          "regions": []
+          "regions": [
+            {
+              "code": "us-pa-sce",
+              "name": "sce",
+              "regions": []
+            }
+          ]
         },
         {
           "code": "us-rdu",
@@ -19612,6 +19638,14 @@
       "name": "gt"
     },
     {
+      "path": "de-nw-ham",
+      "name": "ham"
+    },
+    {
+      "path": "de-nw-hamm",
+      "name": "hamm"
+    },
+    {
       "path": "de-nw-hf",
       "name": "hf"
     },
@@ -22078,6 +22112,10 @@
     {
       "path": "it-vda",
       "name": "Valle d'Aosta"
+    },
+    {
+      "path": "it-vem",
+      "name": "vem"
     },
     {
       "path": "it-ven",
@@ -25420,6 +25458,10 @@
       "name": "Maryland"
     },
     {
+      "path": "us-midatlantic",
+      "name": "midatlantic"
+    },
+    {
       "path": "us-midwest",
       "name": "midwest"
     },
@@ -25478,6 +25520,10 @@
     {
       "path": "us-pa",
       "name": "pa"
+    },
+    {
+      "path": "us-pa-sce",
+      "name": "sce"
     },
     {
       "path": "us-pgd",

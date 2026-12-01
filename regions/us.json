@@ -468,6 +468,11 @@
       "regions": []
     },
     {
+      "code": "us-midatlantic",
+      "name": "midatlantic",
+      "regions": []
+    },
+    {
       "code": "us-midwest",
       "name": "midwest",
       "regions": []
@@ -532,7 +537,13 @@
     {
       "code": "us-pa",
       "name": "pa",
-      "regions": []
+      "regions": [
+        {
+          "code": "us-pa-sce",
+          "name": "sce",
+          "regions": []
+        }
+      ]
     },
     {
       "code": "us-rdu",
