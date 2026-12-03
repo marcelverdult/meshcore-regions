@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:13:52Z",
+  "generated_at": "2026-12-03T01:24:48Z",
   "buckets": {
     "a": [
       {
@@ -1044,6 +1044,11 @@
         "first_seen": "2026-08-26T03:47:04Z"
       },
       {
+        "raw": "de-ba-kats-brk",
+        "reason": "missing_parent:de-ba",
+        "first_seen": "2026-12-03T01:24:48Z"
+      },
+      {
         "raw": "de-bwald",
         "reason": "no_root",
         "first_seen": "2026-08-07T14:55:38Z"
@@ -1082,6 +1087,11 @@
         "raw": "de-hh--de-sh--de-nord",
         "reason": "invalid_chars",
         "first_seen": "2026-09-19T07:42:18Z"
+      },
+      {
+        "raw": "de-kg-kats",
+        "reason": "missing_parent:de-kg",
+        "first_seen": "2026-12-03T01:24:48Z"
       },
       {
         "raw": "de-leipzig-halle",
@@ -2695,6 +2705,11 @@
         "raw": "homburg",
         "reason": "no_root",
         "first_seen": "2026-05-20T16:01:05Z"
+      },
+      {
+        "raw": "horneburg",
+        "reason": "no_root",
+        "first_seen": "2026-12-03T01:24:48Z"
       },
       {
         "raw": "hrc",
