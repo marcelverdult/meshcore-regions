@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:24:48Z",
+  "generated_at": "2026-12-04T03:47:24Z",
   "tree": [
     {
       "code": "ad",
@@ -8564,6 +8564,11 @@
               "regions": []
             }
           ]
+        },
+        {
+          "code": "fr-sudouest",
+          "name": "sudouest",
+          "regions": []
         }
       ]
     },
@@ -21438,6 +21443,10 @@
     {
       "path": "fr-sud-est",
       "name": "est"
+    },
+    {
+      "path": "fr-sudouest",
+      "name": "sudouest"
     },
     {
       "path": "frankfurt",
