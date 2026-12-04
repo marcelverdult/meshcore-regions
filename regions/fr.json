@@ -548,6 +548,11 @@
           "regions": []
         }
       ]
+    },
+    {
+      "code": "fr-sudouest",
+      "name": "sudouest",
+      "regions": []
     }
   ]
 }

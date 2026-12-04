@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:24:48Z",
+  "generated_at": "2026-12-04T03:47:24Z",
   "buckets": {
     "a": [
       {
@@ -1199,6 +1199,11 @@
         "first_seen": "2026-09-07T15:53:42Z"
       },
       {
+        "raw": "dessau",
+        "reason": "no_root",
+        "first_seen": "2026-12-04T03:47:24Z"
+      },
+      {
         "raw": "desued",
         "reason": "no_root",
         "first_seen": "2026-07-21T05:42:27Z"
@@ -1552,6 +1557,16 @@
         "raw": "dl-bw",
         "reason": "no_root",
         "first_seen": "2026-11-21T10:30:30Z"
+      },
+      {
+        "raw": "dl-by-mfr",
+        "reason": "no_root",
+        "first_seen": "2026-12-04T03:47:24Z"
+      },
+      {
+        "raw": "dl-by-mfr-erh",
+        "reason": "no_root",
+        "first_seen": "2026-12-04T03:47:24Z"
       },
       {
         "raw": "dl-mitte",
@@ -3749,6 +3764,11 @@
         "first_seen": "2026-06-27T04:21:33Z"
       },
       {
+        "raw": "niedersachsen",
+        "reason": "no_root",
+        "first_seen": "2026-12-04T03:47:24Z"
+      },
+      {
         "raw": "nina-ruhrpott",
         "reason": "no_root",
         "first_seen": "2026-06-04T04:31:07Z"
@@ -4897,6 +4917,16 @@
         "raw": "sdz",
         "reason": "no_root",
         "first_seen": "2026-07-22T05:41:45Z"
+      },
+      {
+        "raw": "se-sh-od",
+        "reason": "missing_parent:se-sh",
+        "first_seen": "2026-12-04T03:47:24Z"
+      },
+      {
+        "raw": "se-sh-pi",
+        "reason": "missing_parent:se-sh",
+        "first_seen": "2026-12-04T03:47:24Z"
       },
       {
         "raw": "se-v-blekinge",
