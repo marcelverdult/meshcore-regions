@@ -56,13 +56,15 @@ The catalog refreshes every night from the public MeshCore map at http://map.kie
 
 <!-- regions:auto-status:begin -->
 
-- Last sync: `2026-12-04T03:47:24Z`
+- Last sync: `2026-12-05T11:23:33Z`
 - Roots: 252
-- Total nodes: 2861
-- Unsorted entries: 1402
+- Total nodes: 2867
+- Unsorted entries: 1408
 
 | when (UTC) | kind | path | note |
 |---|---|---|---|
+| 2026-12-04T03:47:34Z | sync | 6fc6447 | Merge pull request #175 from marcelverdult/sync/auto |
+| 2026-12-04T03:47:26Z | sync | 074f8df | sync: 1 added, 0 resolved, 1402 unsorted |
 | 2026-12-03T01:24:56Z | sync | 99e14db | Merge pull request #174 from marcelverdult/sync/auto |
 | 2026-12-03T01:24:50Z | sync | 2c50dd7 | sync: 2 added, 0 resolved, 1396 unsorted |
 | 2026-12-01T20:14:02Z | sync | 88fd306 | Merge pull request #173 from marcelverdult/sync/auto |
@@ -81,8 +83,6 @@ The catalog refreshes every night from the public MeshCore map at http://map.kie
 | 2026-11-25T11:57:06Z | sync | 97e8ab9 | sync: 0 added, 0 resolved, 1371 unsorted |
 | 2026-11-24T13:09:12Z | sync | bae8fdb | Merge pull request #166 from marcelverdult/sync/auto |
 | 2026-11-24T13:09:03Z | sync | 3ca006f | sync: 6 added, 0 resolved, 1367 unsorted |
-| 2026-11-23T11:36:14Z | sync | 2968147 | Merge pull request #165 from marcelverdult/sync/auto |
-| 2026-11-23T11:36:08Z | sync | 4c13e71 | sync: 4 added, 0 resolved, 1360 unsorted |
 
 <!-- regions:auto-status:end -->
 

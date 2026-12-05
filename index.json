@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:47:24Z",
+  "generated_at": "2026-12-05T11:23:33Z",
   "tree": [
     {
       "code": "ad",
@@ -4169,7 +4169,13 @@
             {
               "code": "de-bb-bar",
               "name": "Barnim",
-              "regions": []
+              "regions": [
+                {
+                  "code": "de-bb-bar-pkt",
+                  "name": "pkt",
+                  "regions": []
+                }
+              ]
             },
             {
               "code": "de-bb-be",
@@ -8080,6 +8086,11 @@
           "regions": []
         },
         {
+          "code": "fr-19",
+          "name": "19",
+          "regions": []
+        },
+        {
           "code": "fr-20r",
           "name": "Corse",
           "regions": []
@@ -8092,6 +8103,11 @@
         {
           "code": "fr-22",
           "name": "22",
+          "regions": []
+        },
+        {
+          "code": "fr-23",
+          "name": "23",
           "regions": []
         },
         {
@@ -8315,6 +8331,16 @@
         {
           "code": "fr-85",
           "name": "85",
+          "regions": []
+        },
+        {
+          "code": "fr-86",
+          "name": "86",
+          "regions": []
+        },
+        {
+          "code": "fr-87",
+          "name": "87",
           "regions": []
         },
         {
@@ -10280,6 +10306,11 @@
             {
               "code": "nl-nb-brd",
               "name": "brd",
+              "regions": []
+            },
+            {
+              "code": "nl-nb-ein",
+              "name": "ein",
               "regions": []
             },
             {
@@ -18037,6 +18068,10 @@
       "name": "Barnim"
     },
     {
+      "path": "de-bb-bar-pkt",
+      "name": "pkt"
+    },
+    {
       "path": "de-bb-be",
       "name": "be"
     },
@@ -21069,6 +21104,10 @@
       "name": "17"
     },
     {
+      "path": "fr-19",
+      "name": "19"
+    },
+    {
       "path": "fr-20r",
       "name": "Corse"
     },
@@ -21079,6 +21118,10 @@
     {
       "path": "fr-22",
       "name": "22"
+    },
+    {
+      "path": "fr-23",
+      "name": "23"
     },
     {
       "path": "fr-24",
@@ -21259,6 +21302,14 @@
     {
       "path": "fr-85",
       "name": "85"
+    },
+    {
+      "path": "fr-86",
+      "name": "86"
+    },
+    {
+      "path": "fr-87",
+      "name": "87"
     },
     {
       "path": "fr-91",
@@ -23099,6 +23150,10 @@
     {
       "path": "nl-nb-brd",
       "name": "brd"
+    },
+    {
+      "path": "nl-nb-ein",
+      "name": "ein"
     },
     {
       "path": "nl-nb-goi",
