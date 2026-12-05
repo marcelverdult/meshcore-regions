@@ -69,7 +69,13 @@
         {
           "code": "de-bb-bar",
           "name": "Barnim",
-          "regions": []
+          "regions": [
+            {
+              "code": "de-bb-bar-pkt",
+              "name": "pkt",
+              "regions": []
+            }
+          ]
         },
         {
           "code": "de-bb-be",

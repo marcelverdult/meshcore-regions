@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:47:24Z",
+  "generated_at": "2026-12-05T11:23:33Z",
   "buckets": {
     "a": [
       {
@@ -3340,6 +3340,11 @@
         "first_seen": "2026-06-17T04:31:21Z"
       },
       {
+        "raw": "lyon",
+        "reason": "no_root",
+        "first_seen": "2026-12-05T11:23:33Z"
+      },
+      {
         "raw": "lys",
         "reason": "no_root",
         "first_seen": "2026-07-10T07:57:19Z"
@@ -3500,6 +3505,11 @@
         "raw": "mge",
         "reason": "no_root",
         "first_seen": "2026-07-31T05:58:52Z"
+      },
+      {
+        "raw": "mghcity",
+        "reason": "no_root",
+        "first_seen": "2026-12-05T11:23:33Z"
       },
       {
         "raw": "mgn",
@@ -3969,6 +3979,11 @@
         "raw": "oag",
         "reason": "no_root",
         "first_seen": "2026-07-31T05:58:52Z"
+      },
+      {
+        "raw": "ober-ramstadt",
+        "reason": "no_root",
+        "first_seen": "2026-12-05T11:23:33Z"
       },
       {
         "raw": "oberberg",
@@ -5646,6 +5661,11 @@
         "first_seen": "2026-08-07T14:55:38Z"
       },
       {
+        "raw": "ttm",
+        "reason": "no_root",
+        "first_seen": "2026-12-05T11:23:33Z"
+      },
+      {
         "raw": "tx",
         "reason": "no_root",
         "first_seen": "2026-08-07T14:55:38Z"
@@ -5830,6 +5850,11 @@
         "first_seen": "2026-08-08T14:12:01Z"
       },
       {
+        "raw": "vr",
+        "reason": "no_root",
+        "first_seen": "2026-12-05T11:23:33Z"
+      },
+      {
         "raw": "vr-hvdg",
         "reason": "no_root",
         "first_seen": "2026-07-31T05:58:52Z"
@@ -5948,6 +5973,11 @@
         "raw": "vr-vrzl",
         "reason": "no_root",
         "first_seen": "2026-08-07T14:55:38Z"
+      },
+      {
+        "raw": "vr-vrzob",
+        "reason": "no_root",
+        "first_seen": "2026-12-05T11:23:33Z"
       },
       {
         "raw": "vr-vrzw",

@@ -64,6 +64,11 @@
       "regions": []
     },
     {
+      "code": "fr-19",
+      "name": "19",
+      "regions": []
+    },
+    {
       "code": "fr-20r",
       "name": "Corse",
       "regions": []
@@ -76,6 +81,11 @@
     {
       "code": "fr-22",
       "name": "22",
+      "regions": []
+    },
+    {
+      "code": "fr-23",
+      "name": "23",
       "regions": []
     },
     {
@@ -299,6 +309,16 @@
     {
       "code": "fr-85",
       "name": "85",
+      "regions": []
+    },
+    {
+      "code": "fr-86",
+      "name": "86",
+      "regions": []
+    },
+    {
+      "code": "fr-87",
+      "name": "87",
       "regions": []
     },
     {
