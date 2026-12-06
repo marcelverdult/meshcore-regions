@@ -1,5 +1,11 @@
 {
   "code": "ph",
   "name": "Philippines",
-  "regions": []
+  "regions": [
+    {
+      "code": "ph-ncrplus",
+      "name": "ncrplus",
+      "regions": []
+    }
+  ]
 }

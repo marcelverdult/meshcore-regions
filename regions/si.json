@@ -1,5 +1,11 @@
 {
   "code": "si",
   "name": "Slovenia",
-  "regions": []
+  "regions": [
+    {
+      "code": "si-pri",
+      "name": "pri",
+      "regions": []
+    }
+  ]
 }
