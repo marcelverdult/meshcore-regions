@@ -570,6 +570,11 @@
       ]
     },
     {
+      "code": "fr-sudest",
+      "name": "sudest",
+      "regions": []
+    },
+    {
       "code": "fr-sudouest",
       "name": "sudouest",
       "regions": []

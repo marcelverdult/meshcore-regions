@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:23:33Z",
+  "generated_at": "2026-12-06T11:15:06Z",
   "buckets": {
     "a": [
       {
@@ -4199,6 +4199,11 @@
         "raw": "ov-ens",
         "reason": "no_root",
         "first_seen": "2026-08-21T03:43:49Z"
+      },
+      {
+        "raw": "ov-t12",
+        "reason": "no_root",
+        "first_seen": "2026-12-06T11:15:06Z"
       },
       {
         "raw": "overath",

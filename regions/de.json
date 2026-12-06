@@ -436,6 +436,11 @@
           "regions": []
         },
         {
+          "code": "de-bw-nsu",
+          "name": "nsu",
+          "regions": []
+        },
+        {
           "code": "de-bw-nt",
           "name": "nt",
           "regions": []
@@ -2635,6 +2640,11 @@
       "code": "de-sh",
       "name": "Schleswig-Holstein",
       "regions": [
+        {
+          "code": "de-sh-ahbg",
+          "name": "ahbg",
+          "regions": []
+        },
         {
           "code": "de-sh-eck",
           "name": "eck",

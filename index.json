@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:23:33Z",
+  "generated_at": "2026-12-06T11:15:06Z",
   "tree": [
     {
       "code": "ad",
@@ -4536,6 +4536,11 @@
               "regions": []
             },
             {
+              "code": "de-bw-nsu",
+              "name": "nsu",
+              "regions": []
+            },
+            {
               "code": "de-bw-nt",
               "name": "nt",
               "regions": []
@@ -6736,6 +6741,11 @@
           "name": "Schleswig-Holstein",
           "regions": [
             {
+              "code": "de-sh-ahbg",
+              "name": "ahbg",
+              "regions": []
+            },
+            {
               "code": "de-sh-eck",
               "name": "eck",
               "regions": []
@@ -8590,6 +8600,11 @@
               "regions": []
             }
           ]
+        },
+        {
+          "code": "fr-sudest",
+          "name": "sudest",
+          "regions": []
         },
         {
           "code": "fr-sudouest",
@@ -11449,7 +11464,13 @@
     {
       "code": "ph",
       "name": "Philippines",
-      "regions": []
+      "regions": [
+        {
+          "code": "ph-ncrplus",
+          "name": "ncrplus",
+          "regions": []
+        }
+      ]
     },
     {
       "code": "pk",
@@ -12278,7 +12299,13 @@
     {
       "code": "si",
       "name": "Slovenia",
-      "regions": []
+      "regions": [
+        {
+          "code": "si-pri",
+          "name": "pri",
+          "regions": []
+        }
+      ]
     },
     {
       "code": "sj",
@@ -18356,6 +18383,10 @@
       "name": "Müllheim"
     },
     {
+      "path": "de-bw-nsu",
+      "name": "nsu"
+    },
+    {
       "path": "de-bw-nt",
       "name": "nt"
     },
@@ -20004,6 +20035,10 @@
       "name": "Schleswig-Holstein"
     },
     {
+      "path": "de-sh-ahbg",
+      "name": "ahbg"
+    },
+    {
       "path": "de-sh-eck",
       "name": "eck"
     },
@@ -21494,6 +21529,10 @@
     {
       "path": "fr-sud-est",
       "name": "est"
+    },
+    {
+      "path": "fr-sudest",
+      "name": "sudest"
     },
     {
       "path": "fr-sudouest",
@@ -24048,6 +24087,10 @@
       "name": "Philippines"
     },
     {
+      "path": "ph-ncrplus",
+      "name": "ncrplus"
+    },
+    {
       "path": "pih",
       "name": "Pocatello"
     },
@@ -24890,6 +24933,10 @@
     {
       "path": "si",
       "name": "Slovenia"
+    },
+    {
+      "path": "si-pri",
+      "name": "pri"
     },
     {
       "path": "sierracounty",
