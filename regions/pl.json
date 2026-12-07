@@ -104,6 +104,11 @@
       "regions": []
     },
     {
+      "code": "pl-pd",
+      "name": "pd",
+      "regions": []
+    },
+    {
       "code": "pl-pk",
       "name": "pk",
       "regions": []
@@ -141,8 +146,18 @@
       "regions": []
     },
     {
+      "code": "pl-waw",
+      "name": "waw",
+      "regions": []
+    },
+    {
       "code": "pl-wlkp",
       "name": "wlkp",
+      "regions": []
+    },
+    {
+      "code": "pl-wm",
+      "name": "wm",
       "regions": []
     },
     {
