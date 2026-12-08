@@ -436,6 +436,11 @@
           "regions": []
         },
         {
+          "code": "de-bw-nak",
+          "name": "nak",
+          "regions": []
+        },
+        {
           "code": "de-bw-nsu",
           "name": "nsu",
           "regions": []
