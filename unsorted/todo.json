@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:28:35Z",
+  "generated_at": "2026-12-08T13:50:58Z",
   "buckets": {
     "a": [
       {
@@ -2463,6 +2463,11 @@
         "raw": "gniezno",
         "reason": "no_root",
         "first_seen": "2026-08-25T03:41:18Z"
+      },
+      {
+        "raw": "goettingen",
+        "reason": "no_root",
+        "first_seen": "2026-12-08T13:50:58Z"
       },
       {
         "raw": "gondomar",
@@ -6780,6 +6785,11 @@
         "first_seen": "2026-07-04T06:13:29Z"
       },
       {
+        "raw": "Emilia-Romagna",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-08T13:50:58Z"
+      },
+      {
         "raw": "ENS",
         "reason": "invalid_chars",
         "first_seen": "2026-10-12T10:03:29Z"
@@ -6950,6 +6960,11 @@
         "first_seen": "2026-11-16T10:27:43Z"
       },
       {
+        "raw": "Liguria",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-08T13:50:58Z"
+      },
+      {
         "raw": "LIN",
         "reason": "invalid_chars",
         "first_seen": "2026-10-20T08:04:42Z"
@@ -6958,6 +6973,11 @@
         "raw": "LNS",
         "reason": "invalid_chars",
         "first_seen": "2026-11-16T10:27:43Z"
+      },
+      {
+        "raw": "Lombardia",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-08T13:50:58Z"
       },
       {
         "raw": "Lot-et-Garonne",
