@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:50:58Z",
+  "generated_at": "2026-12-09T15:48:36Z",
   "tree": [
     {
       "code": "ad",
@@ -5469,6 +5469,11 @@
               "regions": []
             },
             {
+              "code": "de-he-esw",
+              "name": "esw",
+              "regions": []
+            },
+            {
               "code": "de-he-f",
               "name": "f",
               "regions": []
@@ -8401,6 +8406,11 @@
         {
           "code": "fr-alsace",
           "name": "alsace",
+          "regions": []
+        },
+        {
+          "code": "fr-aqu",
+          "name": "aqu",
           "regions": []
         },
         {
@@ -11650,6 +11660,11 @@
           "regions": []
         },
         {
+          "code": "pl-wn",
+          "name": "wn",
+          "regions": []
+        },
+        {
           "code": "pl-wp",
           "name": "wp",
           "regions": []
@@ -13075,6 +13090,11 @@
             {
               "code": "us-ms-ne-mm",
               "name": "NE MS Mesh Region, MeshMapper variant of us-ms-ne",
+              "regions": []
+            },
+            {
+              "code": "us-ms-pb",
+              "name": "pb",
               "regions": []
             }
           ]
@@ -19124,6 +19144,10 @@
       "name": "da"
     },
     {
+      "path": "de-he-esw",
+      "name": "esw"
+    },
+    {
       "path": "de-he-f",
       "name": "f"
     },
@@ -21430,6 +21454,10 @@
     {
       "path": "fr-alsace",
       "name": "alsace"
+    },
+    {
+      "path": "fr-aqu",
+      "name": "aqu"
     },
     {
       "path": "fr-ara",
@@ -24240,6 +24268,10 @@
       "name": "wm"
     },
     {
+      "path": "pl-wn",
+      "name": "wn"
+    },
+    {
       "path": "pl-wp",
       "name": "wp"
     },
@@ -25674,6 +25706,10 @@
     {
       "path": "us-ms-ne-mm",
       "name": "NE MS Mesh Region, MeshMapper variant of us-ms-ne"
+    },
+    {
+      "path": "us-ms-pb",
+      "name": "pb"
     },
     {
       "path": "us-nc",

@@ -515,6 +515,11 @@
           "code": "us-ms-ne-mm",
           "name": "NE MS Mesh Region, MeshMapper variant of us-ms-ne",
           "regions": []
+        },
+        {
+          "code": "us-ms-pb",
+          "name": "pb",
+          "regions": []
         }
       ]
     },
