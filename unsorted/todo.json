@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:48:36Z",
+  "generated_at": "2026-12-10T17:33:01Z",
   "buckets": {
     "a": [
       {
@@ -101,6 +101,11 @@
         "raw": "agh",
         "reason": "no_root",
         "first_seen": "2026-05-20T16:01:05Z"
+      },
+      {
+        "raw": "ahr",
+        "reason": "no_root",
+        "first_seen": "2026-12-10T17:33:01Z"
       },
       {
         "raw": "ahrtal",
@@ -3767,6 +3772,11 @@
         "raw": "nh-noordf",
         "reason": "no_root",
         "first_seen": "2026-07-31T10:57:23Z"
+      },
+      {
+        "raw": "ni-de-notfunk",
+        "reason": "missing_parent:ni-de",
+        "first_seen": "2026-12-10T17:33:01Z"
       },
       {
         "raw": "nia",

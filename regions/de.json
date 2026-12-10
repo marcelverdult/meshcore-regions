@@ -1819,6 +1819,11 @@
           "regions": []
         },
         {
+          "code": "de-ni-112",
+          "name": "112",
+          "regions": []
+        },
+        {
           "code": "de-ni-aur",
           "name": "Landkreis Aurich",
           "regions": []
@@ -1952,7 +1957,13 @@
         {
           "code": "de-ni-lg",
           "name": "Landkreis Lüneburg",
-          "regions": []
+          "regions": [
+            {
+              "code": "de-ni-lg-112",
+              "name": "112",
+              "regions": []
+            }
+          ]
         },
         {
           "code": "de-ni-ni",

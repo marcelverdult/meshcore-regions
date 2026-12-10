@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:48:36Z",
+  "generated_at": "2026-12-10T17:33:01Z",
   "tree": [
     {
       "code": "ad",
@@ -5919,6 +5919,11 @@
               "regions": []
             },
             {
+              "code": "de-ni-112",
+              "name": "112",
+              "regions": []
+            },
+            {
               "code": "de-ni-aur",
               "name": "Landkreis Aurich",
               "regions": []
@@ -6052,7 +6057,13 @@
             {
               "code": "de-ni-lg",
               "name": "Landkreis Lüneburg",
-              "regions": []
+              "regions": [
+                {
+                  "code": "de-ni-lg-112",
+                  "name": "112",
+                  "regions": []
+                }
+              ]
             },
             {
               "code": "de-ni-ni",
@@ -19484,6 +19495,10 @@
       "name": "Niedersachsen"
     },
     {
+      "path": "de-ni-112",
+      "name": "112"
+    },
+    {
       "path": "de-ni-aur",
       "name": "Landkreis Aurich"
     },
@@ -19590,6 +19605,10 @@
     {
       "path": "de-ni-lg",
       "name": "Landkreis Lüneburg"
+    },
+    {
+      "path": "de-ni-lg-112",
+      "name": "112"
     },
     {
       "path": "de-ni-ni",
