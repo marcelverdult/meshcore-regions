@@ -153,6 +153,31 @@
       "regions": []
     },
     {
+      "code": "no-46",
+      "name": "46",
+      "regions": []
+    },
+    {
+      "code": "no-4601",
+      "name": "4601",
+      "regions": []
+    },
+    {
+      "code": "no-4626",
+      "name": "4626",
+      "regions": []
+    },
+    {
+      "code": "no-4627",
+      "name": "4627",
+      "regions": []
+    },
+    {
+      "code": "no-4631",
+      "name": "4631",
+      "regions": []
+    },
+    {
       "code": "no-alta",
       "name": "Alta",
       "regions": []
@@ -240,6 +265,11 @@
     {
       "code": "no-trondheim",
       "name": "Trondheim",
+      "regions": []
+    },
+    {
+      "code": "no-vest",
+      "name": "vest",
       "regions": []
     },
     {

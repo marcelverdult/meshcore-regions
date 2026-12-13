@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:54:49Z",
+  "generated_at": "2026-12-13T16:54:33Z",
   "buckets": {
     "a": [
       {
@@ -700,6 +700,11 @@
         "first_seen": "2026-05-20T16:01:05Z"
       },
       {
+        "raw": "bx-li",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
+      },
+      {
         "raw": "bxh",
         "reason": "no_root",
         "first_seen": "2026-08-07T14:55:38Z"
@@ -1059,6 +1064,11 @@
         "first_seen": "2026-08-07T14:55:38Z"
       },
       {
+        "raw": "de-bY",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-13T16:54:33Z"
+      },
+      {
         "raw": "de-by-dah-obenamhuegel-links",
         "reason": "missing_parent:de-by-dah-obenamhuegel",
         "first_seen": "2026-05-20T16:01:05Z"
@@ -1307,6 +1317,26 @@
         "raw": "dk42",
         "reason": "no_root",
         "first_seen": "2026-06-01T04:31:59Z"
+      },
+      {
+        "raw": "dk44",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
+      },
+      {
+        "raw": "dk45",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
+      },
+      {
+        "raw": "dk459",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
+      },
+      {
+        "raw": "dk4593",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
       },
       {
         "raw": "dk46",
@@ -1936,6 +1966,11 @@
         "first_seen": "2026-05-20T16:01:05Z"
       },
       {
+        "raw": "emiliaromagna",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
+      },
+      {
         "raw": "emm",
         "reason": "no_root",
         "first_seen": "2026-10-14T08:16:16Z"
@@ -2201,6 +2236,11 @@
         "raw": "flathead-valley",
         "reason": "no_root",
         "first_seen": "2026-05-20T16:01:05Z"
+      },
+      {
+        "raw": "flex",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
       },
       {
         "raw": "flieden",
@@ -2798,6 +2838,11 @@
       }
     ],
     "i": [
+      {
+        "raw": "iasi",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
+      },
       {
         "raw": "iceland",
         "reason": "no_root",
@@ -3430,6 +3475,11 @@
         "raw": "mdmesh",
         "reason": "no_root",
         "first_seen": "2026-11-28T11:14:07Z"
+      },
+      {
+        "raw": "mdro",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
       },
       {
         "raw": "mdt",
@@ -4248,6 +4298,11 @@
         "first_seen": "2026-05-20T16:01:05Z"
       },
       {
+        "raw": "paf",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
+      },
+      {
         "raw": "palatina",
         "reason": "no_root",
         "first_seen": "2026-06-08T04:31:32Z"
@@ -4311,6 +4366,11 @@
         "raw": "petersberg",
         "reason": "no_root",
         "first_seen": "2026-09-07T07:45:12Z"
+      },
+      {
+        "raw": "pfaffenhofen",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
       },
       {
         "raw": "pforzheim",
@@ -4406,6 +4466,11 @@
         "raw": "ppk",
         "reason": "no_root",
         "first_seen": "2026-08-07T14:55:38Z"
+      },
+      {
+        "raw": "pq",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
       },
       {
         "raw": "prc",
@@ -5454,6 +5519,11 @@
         "raw": "ta",
         "reason": "no_root",
         "first_seen": "2026-05-23T04:17:08Z"
+      },
+      {
+        "raw": "tallinn",
+        "reason": "no_root",
+        "first_seen": "2026-12-13T16:54:33Z"
       },
       {
         "raw": "tardis",
