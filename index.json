@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:54:49Z",
+  "generated_at": "2026-12-13T16:54:33Z",
   "tree": [
     {
       "code": "ad",
@@ -5756,6 +5756,11 @@
           "regions": []
         },
         {
+          "code": "de-mfr",
+          "name": "mfr",
+          "regions": []
+        },
+        {
           "code": "de-mh",
           "name": "mh",
           "regions": []
@@ -7154,6 +7159,11 @@
         {
           "code": "de-suedwest",
           "name": "suedwest",
+          "regions": []
+        },
+        {
+          "code": "de-suhl",
+          "name": "suhl",
           "regions": []
         },
         {
@@ -9987,6 +9997,11 @@
           "regions": []
         },
         {
+          "code": "nl-ens",
+          "name": "ens",
+          "regions": []
+        },
+        {
           "code": "nl-evo",
           "name": "evo",
           "regions": []
@@ -11186,6 +11201,31 @@
           "regions": []
         },
         {
+          "code": "no-46",
+          "name": "46",
+          "regions": []
+        },
+        {
+          "code": "no-4601",
+          "name": "4601",
+          "regions": []
+        },
+        {
+          "code": "no-4626",
+          "name": "4626",
+          "regions": []
+        },
+        {
+          "code": "no-4627",
+          "name": "4627",
+          "regions": []
+        },
+        {
+          "code": "no-4631",
+          "name": "4631",
+          "regions": []
+        },
+        {
           "code": "no-alta",
           "name": "Alta",
           "regions": []
@@ -11273,6 +11313,11 @@
         {
           "code": "no-trondheim",
           "name": "Trondheim",
+          "regions": []
+        },
+        {
+          "code": "no-vest",
+          "name": "vest",
           "regions": []
         },
         {
@@ -19386,6 +19431,10 @@
       "name": "magdeburg"
     },
     {
+      "path": "de-mfr",
+      "name": "mfr"
+    },
+    {
       "path": "de-mh",
       "name": "mh"
     },
@@ -20420,6 +20469,10 @@
     {
       "path": "de-suedwest",
       "name": "suedwest"
+    },
+    {
+      "path": "de-suhl",
+      "name": "suhl"
     },
     {
       "path": "de-sz",
@@ -22990,6 +23043,10 @@
       "name": "emn"
     },
     {
+      "path": "nl-ens",
+      "name": "ens"
+    },
+    {
       "path": "nl-evo",
       "name": "evo"
     },
@@ -23834,6 +23891,26 @@
       "name": "Buskerud"
     },
     {
+      "path": "no-46",
+      "name": "46"
+    },
+    {
+      "path": "no-4601",
+      "name": "4601"
+    },
+    {
+      "path": "no-4626",
+      "name": "4626"
+    },
+    {
+      "path": "no-4627",
+      "name": "4627"
+    },
+    {
+      "path": "no-4631",
+      "name": "4631"
+    },
+    {
       "path": "no-alta",
       "name": "Alta"
     },
@@ -23904,6 +23981,10 @@
     {
       "path": "no-trondheim",
       "name": "Trondheim"
+    },
+    {
+      "path": "no-vest",
+      "name": "vest"
     },
     {
       "path": "noc",

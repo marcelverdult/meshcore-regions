@@ -1656,6 +1656,11 @@
       "regions": []
     },
     {
+      "code": "de-mfr",
+      "name": "mfr",
+      "regions": []
+    },
+    {
       "code": "de-mh",
       "name": "mh",
       "regions": []
@@ -3054,6 +3059,11 @@
     {
       "code": "de-suedwest",
       "name": "suedwest",
+      "regions": []
+    },
+    {
+      "code": "de-suhl",
+      "name": "suhl",
       "regions": []
     },
     {
