@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:17:32Z",
+  "generated_at": "2026-12-15T22:28:17Z",
   "buckets": {
     "a": [
       {
@@ -350,9 +350,19 @@
         "first_seen": "2026-08-07T14:55:38Z"
       },
       {
+        "raw": "bayern",
+        "reason": "no_root",
+        "first_seen": "2026-12-15T22:28:17Z"
+      },
+      {
         "raw": "bbx",
         "reason": "no_root",
         "first_seen": "2026-06-12T04:30:42Z"
+      },
+      {
+        "raw": "bcint",
+        "reason": "no_root",
+        "first_seen": "2026-12-15T22:28:17Z"
       },
       {
         "raw": "bcrk",
@@ -2420,6 +2430,21 @@
         "first_seen": "2026-05-30T04:22:12Z"
       },
       {
+        "raw": "gc-la",
+        "reason": "no_root",
+        "first_seen": "2026-12-15T22:28:17Z"
+      },
+      {
+        "raw": "gc-la-msy",
+        "reason": "no_root",
+        "first_seen": "2026-12-15T22:28:17Z"
+      },
+      {
+        "raw": "gc-la-msy-mm",
+        "reason": "no_root",
+        "first_seen": "2026-12-15T22:28:17Z"
+      },
+      {
         "raw": "gci",
         "reason": "no_root",
         "first_seen": "2026-08-16T03:41:19Z"
@@ -2635,6 +2660,11 @@
         "raw": "hampshire",
         "reason": "no_root",
         "first_seen": "2026-08-08T14:40:01Z"
+      },
+      {
+        "raw": "hamradio",
+        "reason": "no_root",
+        "first_seen": "2026-12-15T22:28:17Z"
       },
       {
         "raw": "hansemash",
@@ -3163,6 +3193,11 @@
         "raw": "lancashire",
         "reason": "no_root",
         "first_seen": "2026-08-21T08:10:45Z"
+      },
+      {
+        "raw": "landkreis-msp",
+        "reason": "no_root",
+        "first_seen": "2026-12-15T22:28:17Z"
       },
       {
         "raw": "langwedel",
@@ -3695,6 +3730,11 @@
         "raw": "msn-hc",
         "reason": "no_root",
         "first_seen": "2026-11-27T11:38:52Z"
+      },
+      {
+        "raw": "msn-rl",
+        "reason": "no_root",
+        "first_seen": "2026-12-15T22:28:17Z"
       },
       {
         "raw": "mso",
