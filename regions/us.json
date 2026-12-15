@@ -520,6 +520,11 @@
           "code": "us-ms-pb",
           "name": "pb",
           "regions": []
+        },
+        {
+          "code": "us-ms-prc",
+          "name": "prc",
+          "regions": []
         }
       ]
     },

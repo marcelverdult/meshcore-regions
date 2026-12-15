@@ -648,6 +648,11 @@
           "regions": []
         },
         {
+          "code": "de-by-am",
+          "name": "am",
+          "regions": []
+        },
+        {
           "code": "de-by-an",
           "name": "an",
           "regions": []
@@ -705,6 +710,11 @@
         {
           "code": "de-by-dlg",
           "name": "dlg",
+          "regions": []
+        },
+        {
+          "code": "de-by-don",
+          "name": "don",
           "regions": []
         },
         {
@@ -932,6 +942,11 @@
           "regions": []
         },
         {
+          "code": "de-by-nm",
+          "name": "nm",
+          "regions": []
+        },
+        {
           "code": "de-by-nord",
           "name": "nord",
           "regions": []
@@ -1089,8 +1104,18 @@
           "regions": []
         },
         {
+          "code": "de-by-rh",
+          "name": "rh",
+          "regions": []
+        },
+        {
           "code": "de-by-ro",
           "name": "Stadt und Landkreis Rosenheim",
+          "regions": []
+        },
+        {
+          "code": "de-by-sc",
+          "name": "sc",
           "regions": []
         },
         {
@@ -1177,6 +1202,11 @@
         {
           "code": "de-by-wue",
           "name": "wue",
+          "regions": []
+        },
+        {
+          "code": "de-by-wug",
+          "name": "wug",
           "regions": []
         },
         {

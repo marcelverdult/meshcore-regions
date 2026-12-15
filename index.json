@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:17:32Z",
+  "generated_at": "2026-12-15T22:28:17Z",
   "tree": [
     {
       "code": "ad",
@@ -4748,6 +4748,11 @@
               "regions": []
             },
             {
+              "code": "de-by-am",
+              "name": "am",
+              "regions": []
+            },
+            {
               "code": "de-by-an",
               "name": "an",
               "regions": []
@@ -4805,6 +4810,11 @@
             {
               "code": "de-by-dlg",
               "name": "dlg",
+              "regions": []
+            },
+            {
+              "code": "de-by-don",
+              "name": "don",
               "regions": []
             },
             {
@@ -5032,6 +5042,11 @@
               "regions": []
             },
             {
+              "code": "de-by-nm",
+              "name": "nm",
+              "regions": []
+            },
+            {
               "code": "de-by-nord",
               "name": "nord",
               "regions": []
@@ -5189,8 +5204,18 @@
               "regions": []
             },
             {
+              "code": "de-by-rh",
+              "name": "rh",
+              "regions": []
+            },
+            {
               "code": "de-by-ro",
               "name": "Stadt und Landkreis Rosenheim",
+              "regions": []
+            },
+            {
+              "code": "de-by-sc",
+              "name": "sc",
               "regions": []
             },
             {
@@ -5277,6 +5302,11 @@
             {
               "code": "de-by-wue",
               "name": "wue",
+              "regions": []
+            },
+            {
+              "code": "de-by-wug",
+              "name": "wug",
               "regions": []
             },
             {
@@ -13163,6 +13193,11 @@
               "code": "us-ms-pb",
               "name": "pb",
               "regions": []
+            },
+            {
+              "code": "us-ms-prc",
+              "name": "prc",
+              "regions": []
             }
           ]
         },
@@ -18647,6 +18682,10 @@
       "name": "agb"
     },
     {
+      "path": "de-by-am",
+      "name": "am"
+    },
+    {
       "path": "de-by-an",
       "name": "an"
     },
@@ -18693,6 +18732,10 @@
     {
       "path": "de-by-dlg",
       "name": "dlg"
+    },
+    {
+      "path": "de-by-don",
+      "name": "don"
     },
     {
       "path": "de-by-ebe",
@@ -18871,6 +18914,10 @@
       "name": "Niederbayern"
     },
     {
+      "path": "de-by-nm",
+      "name": "nm"
+    },
+    {
       "path": "de-by-nord",
       "name": "nord"
     },
@@ -18995,8 +19042,16 @@
       "name": "rgbg"
     },
     {
+      "path": "de-by-rh",
+      "name": "rh"
+    },
+    {
       "path": "de-by-ro",
       "name": "Stadt und Landkreis Rosenheim"
+    },
+    {
+      "path": "de-by-sc",
+      "name": "sc"
     },
     {
       "path": "de-by-schw",
@@ -19065,6 +19120,10 @@
     {
       "path": "de-by-wue",
       "name": "wue"
+    },
+    {
+      "path": "de-by-wug",
+      "name": "wug"
     },
     {
       "path": "de-ch",
@@ -25829,6 +25888,10 @@
     {
       "path": "us-ms-pb",
       "name": "pb"
+    },
+    {
+      "path": "us-ms-prc",
+      "name": "prc"
     },
     {
       "path": "us-nc",
