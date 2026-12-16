@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:28:17Z",
+  "generated_at": "2026-12-16T13:52:17Z",
   "buckets": {
     "a": [
       {
@@ -3118,6 +3118,11 @@
         "first_seen": "2026-05-22T04:30:37Z"
       },
       {
+        "raw": "kohkamp3",
+        "reason": "no_root",
+        "first_seen": "2026-12-16T13:52:17Z"
+      },
+      {
         "raw": "koi",
         "reason": "no_root",
         "first_seen": "2026-06-01T04:31:59Z"
@@ -5314,6 +5319,11 @@
         "first_seen": "2026-08-23T03:43:27Z"
       },
       {
+        "raw": "solaris",
+        "reason": "no_root",
+        "first_seen": "2026-12-16T13:52:17Z"
+      },
+      {
         "raw": "solent",
         "reason": "no_root",
         "first_seen": "2026-06-04T21:11:25Z"
@@ -5492,6 +5502,11 @@
         "raw": "suisse",
         "reason": "no_root",
         "first_seen": "2026-06-04T04:31:07Z"
+      },
+      {
+        "raw": "suisse-romande",
+        "reason": "no_root",
+        "first_seen": "2026-12-16T13:52:17Z"
       },
       {
         "raw": "suldotejo",
@@ -6623,6 +6638,16 @@
         "raw": "0bitbbs",
         "reason": "no_root",
         "first_seen": "2026-08-04T05:41:10Z"
+      },
+      {
+        "raw": "26-07",
+        "reason": "no_root",
+        "first_seen": "2026-12-16T13:52:17Z"
+      },
+      {
+        "raw": "30",
+        "reason": "no_root",
+        "first_seen": "2026-12-16T13:52:17Z"
       },
       {
         "raw": "4669",

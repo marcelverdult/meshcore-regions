@@ -3,6 +3,11 @@
   "name": "Belgium",
   "regions": [
     {
+      "code": "be-bebb",
+      "name": "bebb",
+      "regions": []
+    },
+    {
       "code": "be-bru",
       "name": "Brussel",
       "regions": [

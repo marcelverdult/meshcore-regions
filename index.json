@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:28:17Z",
+  "generated_at": "2026-12-16T13:52:17Z",
   "tree": [
     {
       "code": "ad",
@@ -633,6 +633,11 @@
       "code": "be",
       "name": "Belgium",
       "regions": [
+        {
+          "code": "be-bebb",
+          "name": "bebb",
+          "regions": []
+        },
         {
           "code": "be-bru",
           "name": "Brussel",
@@ -15264,6 +15269,10 @@
     {
       "path": "be-ant",
       "name": "Grand Anvers"
+    },
+    {
+      "path": "be-bebb",
+      "name": "bebb"
     },
     {
       "path": "be-bru",
