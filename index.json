@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:52:17Z",
+  "generated_at": "2026-12-18T09:01:33Z",
   "tree": [
     {
       "code": "ad",
@@ -5204,6 +5204,11 @@
               "regions": []
             },
             {
+              "code": "de-by-region10",
+              "name": "region10",
+              "regions": []
+            },
+            {
               "code": "de-by-rgbg",
               "name": "rgbg",
               "regions": []
@@ -5604,8 +5609,23 @@
                   "regions": []
                 },
                 {
+                  "code": "de-he-vb-fre",
+                  "name": "fre",
+                  "regions": []
+                },
+                {
                   "code": "de-he-vb-grb",
                   "name": "grb",
+                  "regions": []
+                },
+                {
+                  "code": "de-he-vb-grh",
+                  "name": "grh",
+                  "regions": []
+                },
+                {
+                  "code": "de-he-vb-her",
+                  "name": "her",
                   "regions": []
                 },
                 {
@@ -5616,6 +5636,16 @@
                 {
                   "code": "de-he-vb-lat",
                   "name": "lat",
+                  "regions": []
+                },
+                {
+                  "code": "de-he-vb-ltt",
+                  "name": "ltt",
+                  "regions": []
+                },
+                {
+                  "code": "de-he-vb-sct",
+                  "name": "sct",
                   "regions": []
                 },
                 {
@@ -6061,6 +6091,11 @@
             {
               "code": "de-ni-h",
               "name": "Region Hannover",
+              "regions": []
+            },
+            {
+              "code": "de-ni-harz",
+              "name": "harz",
               "regions": []
             },
             {
@@ -7111,7 +7146,13 @@
             {
               "code": "de-st-blk",
               "name": "blk",
-              "regions": []
+              "regions": [
+                {
+                  "code": "de-st-blk-wsf",
+                  "name": "wsf",
+                  "regions": []
+                }
+              ]
             },
             {
               "code": "de-st-de",
@@ -8638,6 +8679,11 @@
         {
           "code": "fr-nor",
           "name": "nor",
+          "regions": []
+        },
+        {
+          "code": "fr-nord",
+          "name": "nord",
           "regions": []
         },
         {
@@ -10643,6 +10689,11 @@
               "regions": []
             },
             {
+              "code": "nl-nh-utr",
+              "name": "utr",
+              "regions": []
+            },
+            {
               "code": "nl-nh-wsp",
               "name": "wsp",
               "regions": []
@@ -10844,6 +10895,11 @@
         {
           "code": "nl-utc",
           "name": "utc",
+          "regions": []
+        },
+        {
+          "code": "nl-utr",
+          "name": "utr",
           "regions": []
         },
         {
@@ -11231,6 +11287,11 @@
           "regions": []
         },
         {
+          "code": "no-3212",
+          "name": "3212",
+          "regions": []
+        },
+        {
           "code": "no-33",
           "name": "Buskerud",
           "regions": []
@@ -11258,6 +11319,21 @@
         {
           "code": "no-4631",
           "name": "4631",
+          "regions": []
+        },
+        {
+          "code": "no-50",
+          "name": "50",
+          "regions": []
+        },
+        {
+          "code": "no-5031",
+          "name": "5031",
+          "regions": []
+        },
+        {
+          "code": "no-5035",
+          "name": "5035",
           "regions": []
         },
         {
@@ -11298,6 +11374,11 @@
         {
           "code": "no-kristiansand",
           "name": "Kristiansand",
+          "regions": []
+        },
+        {
+          "code": "no-midt",
+          "name": "midt",
           "regions": []
         },
         {
@@ -13270,6 +13351,11 @@
             {
               "code": "us-cha",
               "name": "Chattanooga TN Mesh Region",
+              "regions": []
+            },
+            {
+              "code": "us-tn-cha",
+              "name": "cha",
               "regions": []
             },
             {
@@ -19047,6 +19133,10 @@
       "name": "r"
     },
     {
+      "path": "de-by-region10",
+      "name": "region10"
+    },
+    {
       "path": "de-by-rgbg",
       "name": "rgbg"
     },
@@ -19359,8 +19449,20 @@
       "name": "ant"
     },
     {
+      "path": "de-he-vb-fre",
+      "name": "fre"
+    },
+    {
       "path": "de-he-vb-grb",
       "name": "grb"
+    },
+    {
+      "path": "de-he-vb-grh",
+      "name": "grh"
+    },
+    {
+      "path": "de-he-vb-her",
+      "name": "her"
     },
     {
       "path": "de-he-vb-kir",
@@ -19369,6 +19471,14 @@
     {
       "path": "de-he-vb-lat",
       "name": "lat"
+    },
+    {
+      "path": "de-he-vb-ltt",
+      "name": "ltt"
+    },
+    {
+      "path": "de-he-vb-sct",
+      "name": "sct"
     },
     {
       "path": "de-he-vb-slz",
@@ -19705,6 +19815,10 @@
     {
       "path": "de-ni-h",
       "name": "Region Hannover"
+    },
+    {
+      "path": "de-ni-harz",
+      "name": "harz"
     },
     {
       "path": "de-ni-he",
@@ -20477,6 +20591,10 @@
     {
       "path": "de-st-blk",
       "name": "blk"
+    },
+    {
+      "path": "de-st-blk-wsf",
+      "name": "wsf"
     },
     {
       "path": "de-st-de",
@@ -21717,6 +21835,10 @@
     {
       "path": "fr-nor",
       "name": "nor"
+    },
+    {
+      "path": "fr-nord",
+      "name": "nord"
     },
     {
       "path": "fr-occ",
@@ -23595,6 +23717,10 @@
       "name": "utg"
     },
     {
+      "path": "nl-nh-utr",
+      "name": "utr"
+    },
+    {
       "path": "nl-nh-wsp",
       "name": "wsp"
     },
@@ -23753,6 +23879,10 @@
     {
       "path": "nl-utc",
       "name": "utc"
+    },
+    {
+      "path": "nl-utr",
+      "name": "utr"
     },
     {
       "path": "nl-varu",
@@ -23955,6 +24085,10 @@
       "name": "Akershus"
     },
     {
+      "path": "no-3212",
+      "name": "3212"
+    },
+    {
       "path": "no-33",
       "name": "Buskerud"
     },
@@ -23977,6 +24111,18 @@
     {
       "path": "no-4631",
       "name": "4631"
+    },
+    {
+      "path": "no-50",
+      "name": "50"
+    },
+    {
+      "path": "no-5031",
+      "name": "5031"
+    },
+    {
+      "path": "no-5035",
+      "name": "5035"
     },
     {
       "path": "no-alta",
@@ -24009,6 +24155,10 @@
     {
       "path": "no-kristiansand",
       "name": "Kristiansand"
+    },
+    {
+      "path": "no-midt",
+      "name": "midt"
     },
     {
       "path": "no-molde",
@@ -25973,6 +26123,10 @@
     {
       "path": "us-tn",
       "name": "tn"
+    },
+    {
+      "path": "us-tn-cha",
+      "name": "cha"
     },
     {
       "path": "us-tn-east",

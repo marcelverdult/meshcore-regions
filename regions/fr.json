@@ -533,6 +533,11 @@
       "regions": []
     },
     {
+      "code": "fr-nord",
+      "name": "nord",
+      "regions": []
+    },
+    {
       "code": "fr-occ",
       "name": "occ",
       "regions": []

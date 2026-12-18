@@ -595,6 +595,11 @@
           "regions": []
         },
         {
+          "code": "us-tn-cha",
+          "name": "cha",
+          "regions": []
+        },
+        {
           "code": "us-tn-east",
           "name": "east",
           "regions": []
