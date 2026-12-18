@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:52:17Z",
+  "generated_at": "2026-12-18T09:01:33Z",
   "buckets": {
     "a": [
       {
@@ -3487,6 +3487,11 @@
         "first_seen": "2026-06-09T04:25:33Z"
       },
       {
+        "raw": "malvik",
+        "reason": "no_root",
+        "first_seen": "2026-12-18T09:01:33Z"
+      },
+      {
         "raw": "manchester",
         "reason": "no_root",
         "first_seen": "2026-09-02T07:29:27Z"
@@ -4902,6 +4907,11 @@
         "first_seen": "2026-05-20T16:01:05Z"
       },
       {
+        "raw": "rptumesh",
+        "reason": "no_root",
+        "first_seen": "2026-12-18T09:01:33Z"
+      },
+      {
         "raw": "ru-ros-KSh",
         "reason": "invalid_chars",
         "first_seen": "2026-10-27T08:32:37Z"
@@ -5729,6 +5739,11 @@
         "raw": "thueringen",
         "reason": "no_root",
         "first_seen": "2026-10-12T10:03:29Z"
+      },
+      {
+        "raw": "thw",
+        "reason": "no_root",
+        "first_seen": "2026-12-18T09:01:33Z"
       },
       {
         "raw": "ti",
@@ -6870,6 +6885,21 @@
         "first_seen": "2026-09-28T09:13:31Z"
       },
       {
+        "raw": "DE-HE-FD",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-18T09:01:33Z"
+      },
+      {
+        "raw": "DE-HE-OST",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-18T09:01:33Z"
+      },
+      {
+        "raw": "DE-MITTE",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-18T09:01:33Z"
+      },
+      {
         "raw": "DE-NW",
         "reason": "invalid_chars",
         "first_seen": "2026-09-28T09:13:31Z"
@@ -6888,6 +6918,11 @@
         "raw": "DE-NW-PB",
         "reason": "invalid_chars",
         "first_seen": "2026-10-19T18:42:34Z"
+      },
+      {
+        "raw": "DE-RHOEN",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-18T09:01:33Z"
       },
       {
         "raw": "DE-RP-COC",

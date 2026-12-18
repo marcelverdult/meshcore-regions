@@ -1099,6 +1099,11 @@
           "regions": []
         },
         {
+          "code": "de-by-region10",
+          "name": "region10",
+          "regions": []
+        },
+        {
           "code": "de-by-rgbg",
           "name": "rgbg",
           "regions": []
@@ -1499,8 +1504,23 @@
               "regions": []
             },
             {
+              "code": "de-he-vb-fre",
+              "name": "fre",
+              "regions": []
+            },
+            {
               "code": "de-he-vb-grb",
               "name": "grb",
+              "regions": []
+            },
+            {
+              "code": "de-he-vb-grh",
+              "name": "grh",
+              "regions": []
+            },
+            {
+              "code": "de-he-vb-her",
+              "name": "her",
               "regions": []
             },
             {
@@ -1511,6 +1531,16 @@
             {
               "code": "de-he-vb-lat",
               "name": "lat",
+              "regions": []
+            },
+            {
+              "code": "de-he-vb-ltt",
+              "name": "ltt",
+              "regions": []
+            },
+            {
+              "code": "de-he-vb-sct",
+              "name": "sct",
               "regions": []
             },
             {
@@ -1956,6 +1986,11 @@
         {
           "code": "de-ni-h",
           "name": "Region Hannover",
+          "regions": []
+        },
+        {
+          "code": "de-ni-harz",
+          "name": "harz",
           "regions": []
         },
         {
@@ -3006,7 +3041,13 @@
         {
           "code": "de-st-blk",
           "name": "blk",
-          "regions": []
+          "regions": [
+            {
+              "code": "de-st-blk-wsf",
+              "name": "wsf",
+              "regions": []
+            }
+          ]
         },
         {
           "code": "de-st-de",

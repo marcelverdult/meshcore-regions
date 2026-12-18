@@ -148,6 +148,11 @@
       "regions": []
     },
     {
+      "code": "no-3212",
+      "name": "3212",
+      "regions": []
+    },
+    {
       "code": "no-33",
       "name": "Buskerud",
       "regions": []
@@ -175,6 +180,21 @@
     {
       "code": "no-4631",
       "name": "4631",
+      "regions": []
+    },
+    {
+      "code": "no-50",
+      "name": "50",
+      "regions": []
+    },
+    {
+      "code": "no-5031",
+      "name": "5031",
+      "regions": []
+    },
+    {
+      "code": "no-5035",
+      "name": "5035",
       "regions": []
     },
     {
@@ -215,6 +235,11 @@
     {
       "code": "no-kristiansand",
       "name": "Kristiansand",
+      "regions": []
+    },
+    {
+      "code": "no-midt",
+      "name": "midt",
       "regions": []
     },
     {
