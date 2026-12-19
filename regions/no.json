@@ -138,6 +138,46 @@
       "regions": []
     },
     {
+      "code": "no-11",
+      "name": "11",
+      "regions": []
+    },
+    {
+      "code": "no-1106",
+      "name": "1106",
+      "regions": []
+    },
+    {
+      "code": "no-1134",
+      "name": "1134",
+      "regions": []
+    },
+    {
+      "code": "no-1145",
+      "name": "1145",
+      "regions": []
+    },
+    {
+      "code": "no-1146",
+      "name": "1146",
+      "regions": []
+    },
+    {
+      "code": "no-1149",
+      "name": "1149",
+      "regions": []
+    },
+    {
+      "code": "no-1151",
+      "name": "1151",
+      "regions": []
+    },
+    {
+      "code": "no-1160",
+      "name": "1160",
+      "regions": []
+    },
+    {
       "code": "no-18",
       "name": "Nordland",
       "regions": []
@@ -168,6 +208,41 @@
       "regions": []
     },
     {
+      "code": "no-4611",
+      "name": "4611",
+      "regions": []
+    },
+    {
+      "code": "no-4612",
+      "name": "4612",
+      "regions": []
+    },
+    {
+      "code": "no-4613",
+      "name": "4613",
+      "regions": []
+    },
+    {
+      "code": "no-4614",
+      "name": "4614",
+      "regions": []
+    },
+    {
+      "code": "no-4615",
+      "name": "4615",
+      "regions": []
+    },
+    {
+      "code": "no-4616",
+      "name": "4616",
+      "regions": []
+    },
+    {
+      "code": "no-4617",
+      "name": "4617",
+      "regions": []
+    },
+    {
       "code": "no-4626",
       "name": "4626",
       "regions": []
@@ -185,6 +260,11 @@
     {
       "code": "no-50",
       "name": "50",
+      "regions": []
+    },
+    {
+      "code": "no-5001",
+      "name": "5001",
       "regions": []
     },
     {
