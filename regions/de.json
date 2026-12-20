@@ -58,6 +58,11 @@
       "regions": []
     },
     {
+      "code": "de-bar",
+      "name": "bar",
+      "regions": []
+    },
+    {
       "code": "de-bay",
       "name": "bay",
       "regions": []
@@ -95,6 +100,11 @@
         {
           "code": "de-bb-cw",
           "name": "cw",
+          "regions": []
+        },
+        {
+          "code": "de-bb-ds",
+          "name": "ds",
           "regions": []
         },
         {
@@ -253,6 +263,11 @@
     {
       "code": "de-bs",
       "name": "bs",
+      "regions": []
+    },
+    {
+      "code": "de-bsmesh",
+      "name": "bsmesh",
       "regions": []
     },
     {
@@ -601,6 +616,11 @@
           "regions": []
         }
       ]
+    },
+    {
+      "code": "de-bwka",
+      "name": "bwka",
+      "regions": []
     },
     {
       "code": "de-bwl",
@@ -1696,6 +1716,11 @@
       "regions": []
     },
     {
+      "code": "de-lds",
+      "name": "lds",
+      "regions": []
+    },
+    {
       "code": "de-le",
       "name": "le",
       "regions": []
@@ -1708,6 +1733,11 @@
     {
       "code": "de-lkos",
       "name": "lkos",
+      "regions": []
+    },
+    {
+      "code": "de-los",
+      "name": "los",
       "regions": []
     },
     {
@@ -1740,6 +1770,11 @@
           "regions": []
         }
       ]
+    },
+    {
+      "code": "de-mol",
+      "name": "mol",
+      "regions": []
     },
     {
       "code": "de-mpids",
@@ -1836,6 +1871,11 @@
           "regions": []
         }
       ]
+    },
+    {
+      "code": "de-mvp",
+      "name": "mvp",
+      "regions": []
     },
     {
       "code": "de-nds",

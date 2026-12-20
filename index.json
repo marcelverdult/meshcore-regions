@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:49:22Z",
+  "generated_at": "2026-12-20T08:55:26Z",
   "tree": [
     {
       "code": "ad",
@@ -4163,6 +4163,11 @@
           "regions": []
         },
         {
+          "code": "de-bar",
+          "name": "bar",
+          "regions": []
+        },
+        {
           "code": "de-bay",
           "name": "bay",
           "regions": []
@@ -4200,6 +4205,11 @@
             {
               "code": "de-bb-cw",
               "name": "cw",
+              "regions": []
+            },
+            {
+              "code": "de-bb-ds",
+              "name": "ds",
               "regions": []
             },
             {
@@ -4358,6 +4368,11 @@
         {
           "code": "de-bs",
           "name": "bs",
+          "regions": []
+        },
+        {
+          "code": "de-bsmesh",
+          "name": "bsmesh",
           "regions": []
         },
         {
@@ -4706,6 +4721,11 @@
               "regions": []
             }
           ]
+        },
+        {
+          "code": "de-bwka",
+          "name": "bwka",
+          "regions": []
         },
         {
           "code": "de-bwl",
@@ -5801,6 +5821,11 @@
           "regions": []
         },
         {
+          "code": "de-lds",
+          "name": "lds",
+          "regions": []
+        },
+        {
           "code": "de-le",
           "name": "le",
           "regions": []
@@ -5813,6 +5838,11 @@
         {
           "code": "de-lkos",
           "name": "lkos",
+          "regions": []
+        },
+        {
+          "code": "de-los",
+          "name": "los",
           "regions": []
         },
         {
@@ -5845,6 +5875,11 @@
               "regions": []
             }
           ]
+        },
+        {
+          "code": "de-mol",
+          "name": "mol",
+          "regions": []
         },
         {
           "code": "de-mpids",
@@ -5941,6 +5976,11 @@
               "regions": []
             }
           ]
+        },
+        {
+          "code": "de-mvp",
+          "name": "mvp",
+          "regions": []
         },
         {
           "code": "de-nds",
@@ -18425,6 +18465,10 @@
       "name": "aur"
     },
     {
+      "path": "de-bar",
+      "name": "bar"
+    },
+    {
       "path": "de-bay",
       "name": "bay"
     },
@@ -18455,6 +18499,10 @@
     {
       "path": "de-bb-cw",
       "name": "cw"
+    },
+    {
+      "path": "de-bb-ds",
+      "name": "ds"
     },
     {
       "path": "de-bb-ee",
@@ -18579,6 +18627,10 @@
     {
       "path": "de-bs",
       "name": "bs"
+    },
+    {
+      "path": "de-bsmesh",
+      "name": "bsmesh"
     },
     {
       "path": "de-bw",
@@ -18843,6 +18895,10 @@
     {
       "path": "de-bw-zak",
       "name": "zak"
+    },
+    {
+      "path": "de-bwka",
+      "name": "bwka"
     },
     {
       "path": "de-bwl",
@@ -19693,6 +19749,10 @@
       "name": "lbc"
     },
     {
+      "path": "de-lds",
+      "name": "lds"
+    },
+    {
       "path": "de-le",
       "name": "le"
     },
@@ -19703,6 +19763,10 @@
     {
       "path": "de-lkos",
       "name": "lkos"
+    },
+    {
+      "path": "de-los",
+      "name": "los"
     },
     {
       "path": "de-magdeburg",
@@ -19727,6 +19791,10 @@
     {
       "path": "de-mitte-des",
       "name": "des"
+    },
+    {
+      "path": "de-mol",
+      "name": "mol"
     },
     {
       "path": "de-mpids",
@@ -19803,6 +19871,10 @@
     {
       "path": "de-mv-vr",
       "name": "vr"
+    },
+    {
+      "path": "de-mvp",
+      "name": "mvp"
     },
     {
       "path": "de-nds",
