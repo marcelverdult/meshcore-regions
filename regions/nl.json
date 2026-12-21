@@ -274,6 +274,11 @@
           "regions": []
         },
         {
+          "code": "nl-fr-out",
+          "name": "out",
+          "regions": []
+        },
+        {
           "code": "nl-fr-tsl",
           "name": "tsl",
           "regions": []

@@ -1596,6 +1596,11 @@
           "regions": []
         },
         {
+          "code": "de-he-zig",
+          "name": "zig",
+          "regions": []
+        },
+        {
           "code": "frankfurt",
           "name": "Frankfurt",
           "regions": []

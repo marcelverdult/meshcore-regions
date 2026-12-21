@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:55:26Z",
+  "generated_at": "2026-12-21T09:57:16Z",
   "tree": [
     {
       "code": "ad",
@@ -5701,6 +5701,11 @@
               "regions": []
             },
             {
+              "code": "de-he-zig",
+              "name": "zig",
+              "regions": []
+            },
+            {
               "code": "frankfurt",
               "name": "Frankfurt",
               "regions": []
@@ -8490,6 +8495,11 @@
           "regions": []
         },
         {
+          "code": "fr-82",
+          "name": "82",
+          "regions": []
+        },
+        {
           "code": "fr-83",
           "name": "83",
           "regions": [
@@ -9293,6 +9303,11 @@
           "name": "Lazio",
           "regions": [
             {
+              "code": "it-laz-ri",
+              "name": "ri",
+              "regions": []
+            },
+            {
               "code": "it-laz-rm",
               "name": "Roma",
               "regions": []
@@ -9514,6 +9529,11 @@
             {
               "code": "it-tos-fi",
               "name": "fi",
+              "regions": []
+            },
+            {
+              "code": "it-tos-gr",
+              "name": "gr",
               "regions": []
             },
             {
@@ -10185,6 +10205,11 @@
             {
               "code": "nl-fr-lwr",
               "name": "lwr",
+              "regions": []
+            },
+            {
+              "code": "nl-fr-out",
+              "name": "out",
               "regions": []
             },
             {
@@ -19661,6 +19686,10 @@
       "name": "woelfersheim"
     },
     {
+      "path": "de-he-zig",
+      "name": "zig"
+    },
+    {
       "path": "de-hes",
       "name": "hes"
     },
@@ -21837,6 +21866,10 @@
       "name": "81"
     },
     {
+      "path": "fr-82",
+      "name": "82"
+    },
+    {
       "path": "fr-83",
       "name": "83"
     },
@@ -22561,6 +22594,10 @@
       "name": "Lazio"
     },
     {
+      "path": "it-laz-ri",
+      "name": "ri"
+    },
+    {
       "path": "it-laz-rm",
       "name": "Roma"
     },
@@ -22731,6 +22768,10 @@
     {
       "path": "it-tos-fi",
       "name": "fi"
+    },
+    {
+      "path": "it-tos-gr",
+      "name": "gr"
     },
     {
       "path": "it-tos-ms",
@@ -23459,6 +23500,10 @@
     {
       "path": "nl-fr-lwr",
       "name": "lwr"
+    },
+    {
+      "path": "nl-fr-out",
+      "name": "out"
     },
     {
       "path": "nl-fr-tsl",

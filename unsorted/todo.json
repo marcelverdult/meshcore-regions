@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:55:26Z",
+  "generated_at": "2026-12-21T09:57:16Z",
   "buckets": {
     "a": [
       {
@@ -2570,6 +2570,11 @@
         "first_seen": "2026-09-11T07:38:47Z"
       },
       {
+        "raw": "gow",
+        "reason": "no_root",
+        "first_seen": "2026-12-21T09:57:16Z"
+      },
+      {
         "raw": "grafschaft-bentheim",
         "reason": "no_root",
         "first_seen": "2026-12-19T08:49:22Z"
@@ -4448,6 +4453,11 @@
         "first_seen": "2026-12-13T16:54:33Z"
       },
       {
+        "raw": "pfalz",
+        "reason": "no_root",
+        "first_seen": "2026-12-21T09:57:16Z"
+      },
+      {
         "raw": "pforzheim",
         "reason": "no_root",
         "first_seen": "2026-05-20T16:01:05Z"
@@ -4930,6 +4940,11 @@
         "raw": "rp",
         "reason": "no_root",
         "first_seen": "2026-05-20T16:01:05Z"
+      },
+      {
+        "raw": "rp-ww",
+        "reason": "no_root",
+        "first_seen": "2026-12-21T09:57:16Z"
       },
       {
         "raw": "rptumesh",
