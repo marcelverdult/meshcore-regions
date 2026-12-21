@@ -85,6 +85,11 @@
       "name": "Lazio",
       "regions": [
         {
+          "code": "it-laz-ri",
+          "name": "ri",
+          "regions": []
+        },
+        {
           "code": "it-laz-rm",
           "name": "Roma",
           "regions": []
@@ -306,6 +311,11 @@
         {
           "code": "it-tos-fi",
           "name": "fi",
+          "regions": []
+        },
+        {
+          "code": "it-tos-gr",
+          "name": "gr",
           "regions": []
         },
         {
