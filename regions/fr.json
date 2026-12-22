@@ -170,6 +170,11 @@
       "regions": []
     },
     {
+      "code": "fr-45",
+      "name": "45",
+      "regions": []
+    },
+    {
       "code": "fr-47",
       "name": "47",
       "regions": []
@@ -459,6 +464,11 @@
       "regions": []
     },
     {
+      "code": "fr-grandidf",
+      "name": "grandidf",
+      "regions": []
+    },
+    {
       "code": "fr-gre",
       "name": "gre",
       "regions": []
@@ -550,6 +560,11 @@
     {
       "code": "fr-nord",
       "name": "nord",
+      "regions": []
+    },
+    {
+      "code": "fr-nordouest",
+      "name": "nordouest",
       "regions": []
     },
     {

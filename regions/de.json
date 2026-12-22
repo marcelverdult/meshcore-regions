@@ -1908,6 +1908,16 @@
           "regions": []
         },
         {
+          "code": "de-ne-gt",
+          "name": "gt",
+          "regions": []
+        },
+        {
+          "code": "de-ne-hol",
+          "name": "hol",
+          "regions": []
+        },
+        {
           "code": "de-ne-lip",
           "name": "lip",
           "regions": []
