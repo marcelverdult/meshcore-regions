@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:57:16Z",
+  "generated_at": "2026-12-22T09:44:25Z",
   "tree": [
     {
       "code": "ad",
@@ -6013,6 +6013,16 @@
               "regions": []
             },
             {
+              "code": "de-ne-gt",
+              "name": "gt",
+              "regions": []
+            },
+            {
+              "code": "de-ne-hol",
+              "name": "hol",
+              "regions": []
+            },
+            {
               "code": "de-ne-lip",
               "name": "lip",
               "regions": []
@@ -8369,6 +8379,11 @@
           "regions": []
         },
         {
+          "code": "fr-45",
+          "name": "45",
+          "regions": []
+        },
+        {
           "code": "fr-47",
           "name": "47",
           "regions": []
@@ -8658,6 +8673,11 @@
           "regions": []
         },
         {
+          "code": "fr-grandidf",
+          "name": "grandidf",
+          "regions": []
+        },
+        {
           "code": "fr-gre",
           "name": "gre",
           "regions": []
@@ -8749,6 +8769,11 @@
         {
           "code": "fr-nord",
           "name": "nord",
+          "regions": []
+        },
+        {
+          "code": "fr-nordouest",
+          "name": "nordouest",
           "regions": []
         },
         {
@@ -19926,6 +19951,14 @@
       "name": "ce"
     },
     {
+      "path": "de-ne-gt",
+      "name": "gt"
+    },
+    {
+      "path": "de-ne-hol",
+      "name": "hol"
+    },
+    {
       "path": "de-ne-lip",
       "name": "lip"
     },
@@ -21766,6 +21799,10 @@
       "name": "44"
     },
     {
+      "path": "fr-45",
+      "name": "45"
+    },
+    {
       "path": "fr-47",
       "name": "47"
     },
@@ -22002,6 +22039,10 @@
       "name": "ges"
     },
     {
+      "path": "fr-grandidf",
+      "name": "grandidf"
+    },
+    {
       "path": "fr-gre",
       "name": "gre"
     },
@@ -22056,6 +22097,10 @@
     {
       "path": "fr-nord",
       "name": "nord"
+    },
+    {
+      "path": "fr-nordouest",
+      "name": "nordouest"
     },
     {
       "path": "fr-occ",
