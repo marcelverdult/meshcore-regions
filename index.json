@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:25:48Z",
+  "generated_at": "2026-12-24T09:42:42Z",
   "tree": [
     {
       "code": "ad",
@@ -4981,6 +4981,11 @@
               "regions": []
             },
             {
+              "code": "de-by-ll",
+              "name": "ll",
+              "regions": []
+            },
+            {
               "code": "de-by-mf",
               "name": "mf",
               "regions": []
@@ -5615,6 +5620,11 @@
               "regions": []
             },
             {
+              "code": "de-he-ost",
+              "name": "ost",
+              "regions": []
+            },
+            {
               "code": "de-he-vb",
               "name": "vb",
               "regions": [
@@ -5626,6 +5636,11 @@
                 {
                   "code": "de-he-vb-ant",
                   "name": "ant",
+                  "regions": []
+                },
+                {
+                  "code": "de-he-vb-fel",
+                  "name": "fel",
                   "regions": []
                 },
                 {
@@ -6612,6 +6627,11 @@
               "regions": []
             },
             {
+              "code": "de-nw-siwi",
+              "name": "siwi",
+              "regions": []
+            },
+            {
               "code": "de-nw-so",
               "name": "Kreis Soest",
               "regions": [
@@ -6748,6 +6768,11 @@
         {
           "code": "de-pi",
           "name": "pi",
+          "regions": []
+        },
+        {
+          "code": "de-rheinmain",
+          "name": "rheinmain",
           "regions": []
         },
         {
@@ -10499,6 +10524,11 @@
         {
           "code": "nl-ldd",
           "name": "ldd",
+          "regions": []
+        },
+        {
+          "code": "nl-leu",
+          "name": "leu",
           "regions": []
         },
         {
@@ -19147,6 +19177,10 @@
       "name": "Landkreis Lindau (Bodensee)"
     },
     {
+      "path": "de-by-ll",
+      "name": "ll"
+    },
+    {
       "path": "de-by-mf",
       "name": "mf"
     },
@@ -19643,6 +19677,10 @@
       "name": "of"
     },
     {
+      "path": "de-he-ost",
+      "name": "ost"
+    },
+    {
       "path": "de-he-vb",
       "name": "vb"
     },
@@ -19653,6 +19691,10 @@
     {
       "path": "de-he-vb-ant",
       "name": "ant"
+    },
+    {
+      "path": "de-he-vb-fel",
+      "name": "fel"
     },
     {
       "path": "de-he-vb-fre",
@@ -20383,6 +20425,10 @@
       "name": "shg"
     },
     {
+      "path": "de-nw-siwi",
+      "name": "siwi"
+    },
+    {
       "path": "de-nw-so",
       "name": "Kreis Soest"
     },
@@ -20473,6 +20519,10 @@
     {
       "path": "de-pi",
       "name": "pi"
+    },
+    {
+      "path": "de-rheinmain",
+      "name": "rheinmain"
     },
     {
       "path": "de-rhoen",
@@ -23757,6 +23807,10 @@
     {
       "path": "nl-ldd",
       "name": "ldd"
+    },
+    {
+      "path": "nl-leu",
+      "name": "leu"
     },
     {
       "path": "nl-ley",
