@@ -876,6 +876,11 @@
           "regions": []
         },
         {
+          "code": "de-by-ll",
+          "name": "ll",
+          "regions": []
+        },
+        {
           "code": "de-by-mf",
           "name": "mf",
           "regions": []
@@ -1510,6 +1515,11 @@
           "regions": []
         },
         {
+          "code": "de-he-ost",
+          "name": "ost",
+          "regions": []
+        },
+        {
           "code": "de-he-vb",
           "name": "vb",
           "regions": [
@@ -1521,6 +1531,11 @@
             {
               "code": "de-he-vb-ant",
               "name": "ant",
+              "regions": []
+            },
+            {
+              "code": "de-he-vb-fel",
+              "name": "fel",
               "regions": []
             },
             {
@@ -2507,6 +2522,11 @@
           "regions": []
         },
         {
+          "code": "de-nw-siwi",
+          "name": "siwi",
+          "regions": []
+        },
+        {
           "code": "de-nw-so",
           "name": "Kreis Soest",
           "regions": [
@@ -2643,6 +2663,11 @@
     {
       "code": "de-pi",
       "name": "pi",
+      "regions": []
+    },
+    {
+      "code": "de-rheinmain",
+      "name": "rheinmain",
       "regions": []
     },
     {
