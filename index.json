@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:42:42Z",
+  "generated_at": "2026-12-25T09:44:41Z",
   "tree": [
     {
       "code": "ad",
@@ -6622,6 +6622,11 @@
               ]
             },
             {
+              "code": "de-nw-rp",
+              "name": "rp",
+              "regions": []
+            },
+            {
               "code": "de-nw-shg",
               "name": "shg",
               "regions": []
@@ -6828,7 +6833,13 @@
             {
               "code": "de-rp-ger",
               "name": "Landkreis Germersheim",
-              "regions": []
+              "regions": [
+                {
+                  "code": "de-rp-ger-mfld",
+                  "name": "mfld",
+                  "regions": []
+                }
+              ]
             },
             {
               "code": "de-rp-ingelheim",
@@ -6861,8 +6872,18 @@
               "regions": []
             },
             {
+              "code": "de-rp-nw",
+              "name": "nw",
+              "regions": []
+            },
+            {
               "code": "de-rp-sp",
               "name": "sp",
+              "regions": []
+            },
+            {
+              "code": "de-rp-suew",
+              "name": "suew",
               "regions": []
             },
             {
@@ -6883,7 +6904,13 @@
             {
               "code": "de-rp-ww",
               "name": "ww",
-              "regions": []
+              "regions": [
+                {
+                  "code": "de-rp-ww-geb",
+                  "name": "geb",
+                  "regions": []
+                }
+              ]
             },
             {
               "code": "westpfalz",
@@ -6954,6 +6981,11 @@
             {
               "code": "de-sh-kiel",
               "name": "kiel",
+              "regions": []
+            },
+            {
+              "code": "de-sh-mitte",
+              "name": "mitte",
               "regions": []
             },
             {
@@ -12431,6 +12463,11 @@
         {
           "code": "ro-mnt",
           "name": "mnt",
+          "regions": []
+        },
+        {
+          "code": "ro-nt",
+          "name": "nt",
           "regions": []
         },
         {
@@ -20421,6 +20458,10 @@
       "name": "ne"
     },
     {
+      "path": "de-nw-rp",
+      "name": "rp"
+    },
+    {
       "path": "de-nw-shg",
       "name": "shg"
     },
@@ -20569,6 +20610,10 @@
       "name": "Landkreis Germersheim"
     },
     {
+      "path": "de-rp-ger-mfld",
+      "name": "mfld"
+    },
+    {
       "path": "de-rp-ingelheim",
       "name": "ingelheim"
     },
@@ -20593,8 +20638,16 @@
       "name": "kus"
     },
     {
+      "path": "de-rp-nw",
+      "name": "nw"
+    },
+    {
       "path": "de-rp-sp",
       "name": "sp"
+    },
+    {
+      "path": "de-rp-suew",
+      "name": "suew"
     },
     {
       "path": "de-rp-wei",
@@ -20611,6 +20664,10 @@
     {
       "path": "de-rp-ww",
       "name": "ww"
+    },
+    {
+      "path": "de-rp-ww-geb",
+      "name": "geb"
     },
     {
       "path": "de-ruhrgebiet",
@@ -20663,6 +20720,10 @@
     {
       "path": "de-sh-kiel",
       "name": "kiel"
+    },
+    {
+      "path": "de-sh-mitte",
+      "name": "mitte"
     },
     {
       "path": "de-sh-nms",
@@ -25351,6 +25412,10 @@
     {
       "path": "ro-mnt",
       "name": "mnt"
+    },
+    {
+      "path": "ro-nt",
+      "name": "nt"
     },
     {
       "path": "ro-sud",
