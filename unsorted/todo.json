@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:42:42Z",
+  "generated_at": "2026-12-25T09:44:41Z",
   "buckets": {
     "a": [
       {
@@ -2166,6 +2166,11 @@
         "first_seen": "2026-08-07T14:55:38Z"
       },
       {
+        "raw": "ettlingen",
+        "reason": "no_root",
+        "first_seen": "2026-12-25T09:44:41Z"
+      },
+      {
         "raw": "eu-nl-ov-ens",
         "reason": "missing_parent:eu-nl",
         "first_seen": "2026-08-21T03:43:49Z"
@@ -4144,6 +4149,11 @@
         "first_seen": "2026-06-12T04:30:42Z"
       },
       {
+        "raw": "nw-rp",
+        "reason": "no_root",
+        "first_seen": "2026-12-25T09:44:41Z"
+      },
+      {
         "raw": "nwe",
         "reason": "no_root",
         "first_seen": "2026-08-15T03:31:58Z"
@@ -4930,11 +4940,6 @@
         "raw": "rlp",
         "reason": "no_root",
         "first_seen": "2026-10-05T09:52:36Z"
-      },
-      {
-        "raw": "ro-nt",
-        "reason": "no_root",
-        "first_seen": "2026-08-07T14:55:38Z"
       },
       {
         "raw": "robot",
