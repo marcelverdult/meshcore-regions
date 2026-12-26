@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:44:41Z",
+  "generated_at": "2026-12-26T09:17:39Z",
   "buckets": {
     "a": [
       {
@@ -156,6 +156,11 @@
         "raw": "alsace",
         "reason": "no_root",
         "first_seen": "2026-06-08T04:31:32Z"
+      },
+      {
+        "raw": "altmark",
+        "reason": "no_root",
+        "first_seen": "2026-12-26T09:17:39Z"
       },
       {
         "raw": "altoreno",
@@ -1107,6 +1112,11 @@
         "raw": "de-by-oft-kc",
         "reason": "missing_parent:de-by-oft",
         "first_seen": "2026-11-10T10:39:25Z"
+      },
+      {
+        "raw": "de-dd-ping",
+        "reason": "missing_parent:de-dd",
+        "first_seen": "2026-12-26T09:17:39Z"
       },
       {
         "raw": "de-dw-ul",
