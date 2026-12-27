@@ -778,8 +778,23 @@
               "regions": []
             },
             {
+              "code": "de-by-fr-kt",
+              "name": "kt",
+              "regions": []
+            },
+            {
               "code": "de-by-fr-n",
               "name": "n",
+              "regions": []
+            },
+            {
+              "code": "de-by-fr-sw",
+              "name": "sw",
+              "regions": []
+            },
+            {
+              "code": "de-by-fr-wue",
+              "name": "wue",
               "regions": []
             }
           ]
