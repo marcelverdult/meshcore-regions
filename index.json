@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:17:39Z",
+  "generated_at": "2026-12-27T09:42:29Z",
   "tree": [
     {
       "code": "ad",
@@ -4883,8 +4883,23 @@
                   "regions": []
                 },
                 {
+                  "code": "de-by-fr-kt",
+                  "name": "kt",
+                  "regions": []
+                },
+                {
                   "code": "de-by-fr-n",
                   "name": "n",
+                  "regions": []
+                },
+                {
+                  "code": "de-by-fr-sw",
+                  "name": "sw",
+                  "regions": []
+                },
+                {
+                  "code": "de-by-fr-wue",
+                  "name": "wue",
                   "regions": []
                 }
               ]
@@ -12416,6 +12431,11 @@
           "regions": []
         },
         {
+          "code": "ro-bc",
+          "name": "bc",
+          "regions": []
+        },
+        {
           "code": "ro-bv",
           "name": "bv",
           "regions": []
@@ -19138,8 +19158,20 @@
       "name": "fue"
     },
     {
+      "path": "de-by-fr-kt",
+      "name": "kt"
+    },
+    {
       "path": "de-by-fr-n",
       "name": "n"
+    },
+    {
+      "path": "de-by-fr-sw",
+      "name": "sw"
+    },
+    {
+      "path": "de-by-fr-wue",
+      "name": "wue"
     },
     {
       "path": "de-by-fra",
@@ -25372,6 +25404,10 @@
     {
       "path": "ro-b",
       "name": "Bucuresti"
+    },
+    {
+      "path": "ro-bc",
+      "name": "bc"
     },
     {
       "path": "ro-bv",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:17:39Z",
+  "generated_at": "2026-12-27T09:42:29Z",
   "buckets": {
     "a": [
       {
@@ -2211,6 +2211,11 @@
         "first_seen": "2026-05-23T04:17:08Z"
       },
       {
+        "raw": "extertal",
+        "reason": "no_root",
+        "first_seen": "2026-12-27T09:42:29Z"
+      },
+      {
         "raw": "exyu",
         "reason": "no_root",
         "first_seen": "2026-11-10T10:39:25Z"
@@ -3368,6 +3373,11 @@
         "raw": "lindlar",
         "reason": "no_root",
         "first_seen": "2026-06-12T04:30:42Z"
+      },
+      {
+        "raw": "lip",
+        "reason": "no_root",
+        "first_seen": "2026-12-27T09:42:29Z"
       },
       {
         "raw": "lisboa",
@@ -4937,6 +4947,11 @@
         "first_seen": "2026-05-30T04:22:12Z"
       },
       {
+        "raw": "rinteln",
+        "reason": "no_root",
+        "first_seen": "2026-12-27T09:42:29Z"
+      },
+      {
         "raw": "rix",
         "reason": "no_root",
         "first_seen": "2026-07-16T05:32:42Z"
@@ -4995,6 +5010,11 @@
         "raw": "rp",
         "reason": "no_root",
         "first_seen": "2026-05-20T16:01:05Z"
+      },
+      {
+        "raw": "rp-nw",
+        "reason": "no_root",
+        "first_seen": "2026-12-27T09:42:29Z"
       },
       {
         "raw": "rp-ww",
@@ -5347,6 +5367,11 @@
         "raw": "sheffield",
         "reason": "no_root",
         "first_seen": "2026-09-07T18:13:20Z"
+      },
+      {
+        "raw": "shg",
+        "reason": "no_root",
+        "first_seen": "2026-12-27T09:42:29Z"
       },
       {
         "raw": "siegen",
@@ -6407,6 +6432,11 @@
         "first_seen": "2026-05-20T16:01:05Z"
       },
       {
+        "raw": "weserbergland",
+        "reason": "no_root",
+        "first_seen": "2026-12-27T09:42:29Z"
+      },
+      {
         "raw": "wesola",
         "reason": "no_root",
         "first_seen": "2026-05-25T04:30:44Z"
@@ -6550,6 +6580,11 @@
         "raw": "wuerzburg",
         "reason": "no_root",
         "first_seen": "2026-10-12T10:03:29Z"
+      },
+      {
+        "raw": "wuppertal",
+        "reason": "no_root",
+        "first_seen": "2026-12-27T09:42:29Z"
       },
       {
         "raw": "wvn",
@@ -6893,6 +6928,11 @@
         "raw": "AT-STMK",
         "reason": "invalid_chars",
         "first_seen": "2026-10-31T09:08:58Z"
+      },
+      {
+        "raw": "AT-STMK-LB",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-27T09:42:29Z"
       },
       {
         "raw": "AT-W",
@@ -7288,6 +7328,11 @@
         "raw": "LAL",
         "reason": "invalid_chars",
         "first_seen": "2026-10-12T10:03:29Z"
+      },
+      {
+        "raw": "Leibnitz",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-27T09:42:29Z"
       },
       {
         "raw": "LEX",
