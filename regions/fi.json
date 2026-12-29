@@ -1,5 +1,21 @@
 {
   "code": "fi",
   "name": "Finland",
-  "regions": []
+  "regions": [
+    {
+      "code": "fi-18",
+      "name": "18",
+      "regions": []
+    },
+    {
+      "code": "fi-ee",
+      "name": "ee",
+      "regions": []
+    },
+    {
+      "code": "fi-hel",
+      "name": "hel",
+      "regions": []
+    }
+  ]
 }

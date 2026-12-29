@@ -54,6 +54,11 @@
       "regions": []
     },
     {
+      "code": "fr-14",
+      "name": "14",
+      "regions": []
+    },
+    {
       "code": "fr-16",
       "name": "16",
       "regions": []
@@ -108,6 +113,16 @@
           "regions": []
         }
       ]
+    },
+    {
+      "code": "fr-27",
+      "name": "27",
+      "regions": []
+    },
+    {
+      "code": "fr-28",
+      "name": "28",
+      "regions": []
     },
     {
       "code": "fr-29",
@@ -530,6 +545,11 @@
           "regions": []
         }
       ]
+    },
+    {
+      "code": "fr-medi",
+      "name": "medi",
+      "regions": []
     },
     {
       "code": "fr-mtq",
