@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:42:29Z",
+  "generated_at": "2026-12-29T10:18:10Z",
   "tree": [
     {
       "code": "ad",
@@ -8251,7 +8251,23 @@
     {
       "code": "fi",
       "name": "Finland",
-      "regions": []
+      "regions": [
+        {
+          "code": "fi-18",
+          "name": "18",
+          "regions": []
+        },
+        {
+          "code": "fi-ee",
+          "name": "ee",
+          "regions": []
+        },
+        {
+          "code": "fi-hel",
+          "name": "hel",
+          "regions": []
+        }
+      ]
     },
     {
       "code": "fj",
@@ -8335,6 +8351,11 @@
           "regions": []
         },
         {
+          "code": "fr-14",
+          "name": "14",
+          "regions": []
+        },
+        {
           "code": "fr-16",
           "name": "16",
           "regions": []
@@ -8389,6 +8410,16 @@
               "regions": []
             }
           ]
+        },
+        {
+          "code": "fr-27",
+          "name": "27",
+          "regions": []
+        },
+        {
+          "code": "fr-28",
+          "name": "28",
+          "regions": []
         },
         {
           "code": "fr-29",
@@ -8811,6 +8842,11 @@
               "regions": []
             }
           ]
+        },
+        {
+          "code": "fr-medi",
+          "name": "medi",
+          "regions": []
         },
         {
           "code": "fr-mtq",
@@ -11026,6 +11062,11 @@
         {
           "code": "nl-tsl",
           "name": "tsl",
+          "regions": []
+        },
+        {
+          "code": "nl-twe",
+          "name": "twe",
           "regions": []
         },
         {
@@ -21766,6 +21807,18 @@
       "name": "Finland"
     },
     {
+      "path": "fi-18",
+      "name": "18"
+    },
+    {
+      "path": "fi-ee",
+      "name": "ee"
+    },
+    {
+      "path": "fi-hel",
+      "name": "hel"
+    },
+    {
       "path": "fif",
       "name": "Fife"
     },
@@ -21842,6 +21895,10 @@
       "name": "13"
     },
     {
+      "path": "fr-14",
+      "name": "14"
+    },
+    {
       "path": "fr-16",
       "name": "16"
     },
@@ -21884,6 +21941,14 @@
     {
       "path": "fr-26-07",
       "name": "07"
+    },
+    {
+      "path": "fr-27",
+      "name": "27"
+    },
+    {
+      "path": "fr-28",
+      "name": "28"
     },
     {
       "path": "fr-29",
@@ -22220,6 +22285,10 @@
     {
       "path": "fr-may",
       "name": "Mayotte"
+    },
+    {
+      "path": "fr-medi",
+      "name": "medi"
     },
     {
       "path": "fr-mtq",
@@ -24260,6 +24329,10 @@
     {
       "path": "nl-tsl",
       "name": "tsl"
+    },
+    {
+      "path": "nl-twe",
+      "name": "twe"
     },
     {
       "path": "nl-ut",

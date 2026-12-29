@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:42:29Z",
+  "generated_at": "2026-12-29T10:18:10Z",
   "buckets": {
     "a": [
       {
@@ -146,6 +146,11 @@
         "raw": "algaeu",
         "reason": "no_root",
         "first_seen": "2026-07-30T05:32:53Z"
+      },
+      {
+        "raw": "alles-um-eins-nach-unten-verse",
+        "reason": "no_root",
+        "first_seen": "2026-12-29T10:18:10Z"
       },
       {
         "raw": "allgaeubodensee",
@@ -305,6 +310,11 @@
         "first_seen": "2026-05-20T16:01:05Z"
       },
       {
+        "raw": "b-sp-16",
+        "reason": "no_root",
+        "first_seen": "2026-12-29T10:18:10Z"
+      },
+      {
         "raw": "backnang",
         "reason": "no_root",
         "first_seen": "2026-10-04T09:11:49Z"
@@ -358,6 +368,11 @@
         "raw": "bartzi",
         "reason": "no_root",
         "first_seen": "2026-06-12T04:30:42Z"
+      },
+      {
+        "raw": "bas",
+        "reason": "no_root",
+        "first_seen": "2026-12-29T10:18:10Z"
       },
       {
         "raw": "bauerbahn",
@@ -4698,6 +4713,11 @@
         "first_seen": "2026-05-20T16:01:05Z"
       },
       {
+        "raw": "pug",
+        "reason": "no_root",
+        "first_seen": "2026-12-29T10:18:10Z"
+      },
+      {
         "raw": "pusteblume",
         "reason": "no_root",
         "first_seen": "2026-07-06T07:05:04Z"
@@ -4890,6 +4910,11 @@
         "raw": "rhein-mein",
         "reason": "no_root",
         "first_seen": "2026-11-24T13:09:01Z"
+      },
+      {
+        "raw": "rhein-necker",
+        "reason": "no_root",
+        "first_seen": "2026-12-29T10:18:10Z"
       },
       {
         "raw": "rheinberg",
@@ -5372,6 +5397,11 @@
         "raw": "shg",
         "reason": "no_root",
         "first_seen": "2026-12-27T09:42:29Z"
+      },
+      {
+        "raw": "sic",
+        "reason": "no_root",
+        "first_seen": "2026-12-29T10:18:10Z"
       },
       {
         "raw": "siegen",
@@ -6036,6 +6066,11 @@
         "raw": "ulrichstein",
         "reason": "no_root",
         "first_seen": "2026-11-09T10:44:18Z"
+      },
+      {
+        "raw": "umb",
+        "reason": "no_root",
+        "first_seen": "2026-12-29T10:18:10Z"
       },
       {
         "raw": "unna",
@@ -6948,6 +6983,11 @@
         "raw": "BALTIC",
         "reason": "invalid_chars",
         "first_seen": "2026-10-19T18:42:34Z"
+      },
+      {
+        "raw": "BER",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-29T10:18:10Z"
       },
       {
         "raw": "BNA",
