@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:18:10Z",
+  "generated_at": "2026-12-30T10:10:04Z",
   "buckets": {
     "a": [
       {
@@ -2603,6 +2603,11 @@
         "raw": "goettingen",
         "reason": "no_root",
         "first_seen": "2026-12-08T13:50:58Z"
+      },
+      {
+        "raw": "goi",
+        "reason": "no_root",
+        "first_seen": "2026-12-30T10:10:04Z"
       },
       {
         "raw": "gondomar",
@@ -7518,6 +7523,11 @@
         "raw": "PL",
         "reason": "invalid_chars",
         "first_seen": "2026-09-25T08:25:08Z"
+      },
+      {
+        "raw": "Reutlingen",
+        "reason": "invalid_chars",
+        "first_seen": "2026-12-30T10:10:04Z"
       },
       {
         "raw": "Rheinland",
