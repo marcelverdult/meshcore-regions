@@ -1559,6 +1559,11 @@
               "regions": []
             },
             {
+              "code": "de-he-vb-gem",
+              "name": "gem",
+              "regions": []
+            },
+            {
               "code": "de-he-vb-grb",
               "name": "grb",
               "regions": []
@@ -1574,6 +1579,11 @@
               "regions": []
             },
             {
+              "code": "de-he-vb-hom",
+              "name": "hom",
+              "regions": []
+            },
+            {
               "code": "de-he-vb-kir",
               "name": "kir",
               "regions": []
@@ -1586,6 +1596,11 @@
             {
               "code": "de-he-vb-ltt",
               "name": "ltt",
+              "regions": []
+            },
+            {
+              "code": "de-he-vb-mue",
+              "name": "mue",
               "regions": []
             },
             {
