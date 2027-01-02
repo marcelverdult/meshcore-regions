@@ -1604,6 +1604,11 @@
               "regions": []
             },
             {
+              "code": "de-he-vb-rom",
+              "name": "rom",
+              "regions": []
+            },
+            {
               "code": "de-he-vb-sct",
               "name": "sct",
               "regions": []
@@ -2066,6 +2071,11 @@
         {
           "code": "de-ni-frie",
           "name": "frie",
+          "regions": []
+        },
+        {
+          "code": "de-ni-friesland",
+          "name": "friesland",
           "regions": []
         },
         {
